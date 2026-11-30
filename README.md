@@ -4,7 +4,9 @@ Faithful migration of **https://www.saluddentalgroupnm.com/** (WordPress 7.1 + D
 Contact Form 7 + Yoast SEO) to **Next.js 15 (App Router), native JavaScript (ES6+), JSX, standard CSS and
 semantic HTML**, hosted on **Vercel**. No WordPress runtime, PHP, jQuery, Tailwind or Bootstrap.
 
-> Status: **review build** on branch `claude/fervent-franklin-izy681`. Production DNS still points to WordPress.
+> Status: **review build**, also pushed to `main` on owner request (2026-11-30) so Vercel builds a
+> Production deployment on `salud-dental-group.vercel.app`. Production DNS still points to WordPress; the
+> vercel.app host stays non-indexable and sends no analytics (only `www.saluddentalgroupnm.com` is treated as production).
 > See `docs/FINAL-REPORT.md` and `docs/APPROVALS.md` before any cutover.
 
 ## How it works
