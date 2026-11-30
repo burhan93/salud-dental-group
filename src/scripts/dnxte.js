@@ -169,6 +169,17 @@ export function initMasonry() {
     const run = () => layoutMasonry(grid, gutter);
     run();
     $$('img', grid).forEach((img) => { if (!img.complete) img.addEventListener('load', run); });
+    // Re-layout once everything has loaded and whenever the grid/column sizer changes
+    // size (Isotope re-laid out on image progress); without this the first layout can use
+    // a pre-CSS sizer width and leave the logos in one overflowing row until a scroll.
+    window.addEventListener('load', run);
+    requestAnimationFrame(() => requestAnimationFrame(run));
+    if ('ResizeObserver' in window) {
+      const ro = new ResizeObserver(() => run());
+      ro.observe(grid);
+      const sizer = grid.querySelector('.grid-sizer');
+      if (sizer) ro.observe(sizer);
+    }
     window.addEventListener('resize', () => { gridSettings(grid); run(); });
     window.addEventListener('scroll', run, { passive: true });
   });

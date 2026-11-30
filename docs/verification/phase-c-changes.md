@@ -57,3 +57,5 @@ added consent sentence (form pages) and the text specials.
 | V12 | specials | Text cards now include the photos cropped from the original promo images (`/assets/img/specials/`), full-width 54px button aligned to the card | owner request |
 | V13 | popup form | Popup z-index raised above the sticky header (was 9999 vs header 10010) | bug fix |
 | V14 | all forms | SMS text-message consent checkbox and its text removed (supersedes V9); server no longer expects it | owner request; APPROVALS P10 |
+| V15 | mobile/tablet menu | Services opens a white mega card: group headings with every service listed (no extra taps per group) + Emergency Dentistry callout; two columns from 600px | owner request; desktop links/menus unchanged |
+| V16 | home + /location/albuquerque-nm/ (mobile) | Fix: insurance-logo masonry grid could start in one overflowing row (horizontal scroll) until the first scroll; layout now re-runs on load and on size changes | defect present since the clone (screenshot runs scroll first, so it was misclassified as 1–3 px rounding) |
