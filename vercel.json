@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/((?!_next/|api/|assets/|wp-content/)(?:[^/]+/)*[^/.]+)",
+      "destination": "/$1/",
+      "statusCode": 301
+    }
+  ]
+}

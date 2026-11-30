@@ -1,6 +1,5 @@
 // Builds a WordPress-identical search results document (head data + body HTML)
 // from the frozen Divi "index" template captured from the original site.
-import { headers } from 'next/headers';
 import { getSpecial } from './pages';
 import { search } from './search';
 
@@ -52,9 +51,12 @@ export function buildSearchPage(term, paged) {
   };
 }
 
-export async function readSearch() {
-  const h = await headers();
-  const term = decodeURIComponent(h.get('x-wp-search') || '');
-  const paged = Math.max(1, Number(h.get('x-wp-paged')) || 1);
-  return { term, paged };
+// Term and page come from the route (/search-results/<page>/<term>/), produced by the
+// rewrites in next.config.mjs. WordPress treats "+" in the term as a space.
+export async function readSearch(params) {
+  const { n, term } = await params;
+  const raw = (term || []).join('/');
+  let t = raw;
+  try { t = decodeURIComponent(raw); } catch { t = raw; }
+  return { term: t.replace(/\+/g, ' '), paged: Math.max(1, Number(n) || 1) };
 }

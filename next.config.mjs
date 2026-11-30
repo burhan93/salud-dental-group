@@ -22,14 +22,15 @@ const CSP = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // WordPress permalinks end with "/". The redirect for slash-less URLs is issued by
-  // middleware.js with HTTP 301 (WordPress status) instead of Next's default 308.
+  // WordPress permalinks end with "/". Slash-less URLs are redirected to the slash URL:
+  // vercel.json answers first with 301 (the WordPress status) at Vercel's edge router;
+  // Next's built-in trailing-slash redirect (308, also permanent) is the fallback.
+  // No middleware is used (all URL handling is static routing).
   trailingSlash: true,
-  skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   reactStrictMode: true,
   images: { unoptimized: true },
-  experimental: { globalNotFound: true }, // WordPress-styled 404 for unmatched URLs // original image files and URLs are preserved as-is
+  experimental: { globalNotFound: true }, // WordPress-styled 404 for unmatched URLs
   async redirects() {
     // Historical redirects that exist on the WordPress site (preserved, same status codes).
     const r = (source, destination, statusCode = 301) => ({ source, destination, statusCode });
@@ -55,11 +56,18 @@ const nextConfig = {
   async rewrites() {
     return {
       beforeFiles: [
-        // WordPress serves the front page for /page/N/ and the blog page for /blog/page/N/
-        // (both canonicalised to the first page). Search pagination uses /page/N/?s=term.
-        { source: '/page/:n(\\d+)/', has: [{ type: 'query', key: 's' }], destination: '/search-results/:n/' },
+        // /search-results/ is internal only (did not exist on WordPress) -> genuine 404.
+        { source: '/search-results/:path*', destination: '/__not-found__/' },
+        // WordPress search: /?s=term (&paged=N), /page/N/?s=term, /search/term/.
+        // The term and page are passed as route segments so the search layout can
+        // build <head> and <body> without middleware.
+        { source: '/', has: [{ type: 'query', key: 's', value: '(?<term>.+)' }, { type: 'query', key: 'paged', value: '(?<paged>\\d+)' }], destination: '/search-results/:paged/:term/' },
+        { source: '/', has: [{ type: 'query', key: 's', value: '(?<term>.+)' }], destination: '/search-results/1/:term/' },
         { source: '/', has: [{ type: 'query', key: 's' }], destination: '/search-results/1/' },
-        { source: '/search/:term/', destination: '/search-results/1/?s=:term' },
+        { source: '/page/:n(\\d+)/', has: [{ type: 'query', key: 's', value: '(?<term>.+)' }], destination: '/search-results/:n/:term/' },
+        { source: '/page/:n(\\d+)/', has: [{ type: 'query', key: 's' }], destination: '/search-results/:n/' },
+        { source: '/search/:term/', destination: '/search-results/1/:term/' },
+        // WordPress serves the front page for /page/N/ and the blog page for /blog/page/N/.
         { source: '/page/:n(\\d+)/', destination: '/' },
         { source: '/blog/page/:n(\\d+)/', destination: '/blog/' },
         // WordPress RSS feeds (served from content/feeds via app/api/feed)
