@@ -1,0 +1,113 @@
+{
+"url": "https://www.saluddentalgroupnm.com/dental-insurance/",
+"path": "/dental-insurance/",
+"key": "dental-insurance",
+"pageId": 3584,
+"title": "Dental Insurance | Salud Dental Group NM",
+"meta": [
+{
+"name": "robots",
+"content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+},
+{
+"property": "og:locale",
+"content": "en_US"
+},
+{
+"property": "og:type",
+"content": "article"
+},
+{
+"property": "og:title",
+"content": "Dental Insurance | Salud Dental Group NM"
+},
+{
+"property": "og:url",
+"content": "https://www.saluddentalgroupnm.com/dental-insurance/"
+},
+{
+"property": "og:site_name",
+"content": "Salud Dental Group NM"
+},
+{
+"property": "article:modified_time",
+"content": "2026-11-26T14:34:43+00:00"
+},
+{
+"property": "og:image",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/welcome-cover.webp"
+},
+{
+"property": "og:image:width",
+"content": "880"
+},
+{
+"property": "og:image:height",
+"content": "576"
+},
+{
+"property": "og:image:type",
+"content": "image/webp"
+},
+{
+"name": "twitter:card",
+"content": "summary_large_image"
+},
+{
+"name": "twitter:label1",
+"content": "Est. reading time"
+},
+{
+"name": "twitter:data1",
+"content": "7 minutes"
+},
+{
+"name": "theme-color",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-navbutton-color",
+"content": "#8cc63f"
+},
+{
+"name": "apple-mobile-web-app-status-bar-style",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-TileImage",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"links": [
+{
+"rel": "canonical",
+"href": "https://www.saluddentalgroupnm.com/dental-insurance/"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "32x32"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "192x192"
+},
+{
+"rel": "apple-touch-icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"jsonld": [
+"{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/dental-insurance\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/dental-insurance\\/\",\"name\":\"Dental Insurance | Salud Dental Group NM\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\"},\"datePublished\":\"2026-10-27T14:58:40+00:00\",\"dateModified\":\"2026-11-26T14:34:43+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/dental-insurance\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.saluddentalgroupnm.com\\/dental-insurance\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/dental-insurance\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Dental Insurance\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"name\":\"Salud Dental Group NM\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.saluddentalgroupnm.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\",\"name\":\"Salud Dental Group NM\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"contentUrl\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"width\":214,\"height\":102,\"caption\":\"Salud Dental Group NM\"},\"image\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\"}}]}",
+"\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalOrganization\",\n  \"@id\": \"https://www.saluddentalgroupnm.com/#organization\",\n  \"name\": \"Salud Dental Group\",\n  \"alternateName\": \"Salud Dental Group NM\",\n  \"url\": \"https://www.saluddentalgroupnm.com/\",\n  \"logo\": {\n    \"@type\": \"ImageObject\",\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\",\n    \"url\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"contentUrl\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"caption\": \"Salud Dental Group\"\n  },\n  \"image\": {\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\"\n  },\n  \"description\": \"Salud Dental Group offers family-friendly dental care in Albuquerque, Chaparral, and Bernalillo, NM, including preventive, cosmetic, and restorative dentistry for every generation.\",\n  \"slogan\": \"Bringing Healthier Smiles to Every Generation\",\n  \"medicalSpecialty\": \"Dentistry\",\n  \"areaServed\": [\n    { \"@type\": \"City\", \"name\": \"Albuquerque, NM\" },\n    { \"@type\": \"City\", \"name\": \"Chaparral, NM\" },\n    { \"@type\": \"City\", \"name\": \"Bernalillo, NM\" }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/saluddentalgroup\",\n    \"https://www.yelp.com/biz/salud-dental-group-albuquerque-2\"\n  ]\n}\n"
+],
+"jsonldInMain": [],
+"htmlClass": "",
+"bodyClass": "wp-singular page-template-default page page-id-3584 wp-theme-Divi wp-child-theme-saluddentalgroupnm et-tb-has-template et-tb-has-header et-tb-has-footer ally-default et_button_left et_button_icon_visible et_pb_button_helper_class et_cover_background et_pb_gutter linux et_pb_gutters2 et_pb_pagebuilder_layout et_smooth_scroll et_no_sidebar et_divi_theme et-db",
+"datePublished": "2026-10-27T14:58:40",
+"dateModified": "2026-11-26T14:34:43",
+"linkOptions": [],
+"html": "\n\n\n\t\t\t\n\t\t\t\t<article class=\"post-3584 page type-page status-publish\" id=\"post-3584\">\n\n\t\t\t\t\n\t\t\t\t\t<div class=\"entry-content\">\n\t\t\t\t\t<div class=\"et-l et-l--post\">\n\t\t\t<div class=\"et_builder_inner_content et_pb_gutters2\">\n\t\t<div class=\"et_pb_section et_pb_section_0 et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_0\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_4_4 et_pb_column_0 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_0 kbs-body-text et_pb_text_align_center et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h1>Dental Insurance</h1></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div><div class=\"et_pb_section et_pb_section_1 kbs-welcome-section et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_1 et_pb_equal_columns et_pb_gutters2\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_2_5 et_pb_column_1 kbs-content-col et_pb_css_mix_blend_mode_passthrough\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_with_border et_pb_module et_pb_image et_pb_image_0 kbs-process-cover\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<span class=\"et_pb_image_wrap\"><img alt=\"Dental Insurance\" class=\"wp-image-3591\" decoding=\"async\" fetchpriority=\"high\" height=\"550\" sizes=\"(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px) 620px, 100vw\" src=\"/wp-content/uploads/dental-insurance-cover.webp\" srcset=\"/wp-content/uploads/dental-insurance-cover.webp 620w, /wp-content/uploads/dental-insurance-cover-480x426.webp 480w\" title=\"\" width=\"620\"/></span>\n\t\t\t</div>\n\t\t\t</div><div class=\"et_pb_column et_pb_column_3_5 et_pb_column_2 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_1 kbs-body-text kbs-heading-title et_pb_text_align_justified et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><p>Dental insurance covers a portion of preventive, minor, and major dental care costs. People should understand the different options available before choosing a dental insurance plan. Dental insurance can help people effectively budget for the cost of maintaining a great smile.</p>\n<p>If you need dental work, dental insurance can help you pay less out-of-pocket costs. Salud Dental Group in Albuquerque and the surrounding area can provide you with information about our accepted dental insurance plans. Call us at <a href=\"tel:+1-505-833-1550\">(505) 833-1550</a> to learn more about our policies and services.</p></div>\n\t\t\t</div><div class=\"et_pb_module et_pb_text et_pb_text_2 kbs-body-text kbs-heading-title et_pb_text_align_justified et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h2>Understanding Dental Insurance</h2>\n<p>Dental insurance gives people coverage to help pay for certain types of dental work. Having this coverage is the best way to prepare for any unexpected dental problems that might arise. Each month, people will pay a set dollar amount, called a premium, to pay for coverage. The monthly premium will depend on the insurance company, the location, and the chosen plan. Depending on the insurance plan, it can cover some or even all of the costs of certain dental treatments.</p>\n<p>In many cases, the dentist’s office will bill the insurance plan directly for care provided, and the patient will only need to pay a copay for each visit or treatment. A dentist <a href=\"https://www.webmd.com/oral-health/guide/dental-health-insurance#2\" rel=\"nofollow noopener\" target=\"_blank\">can not answer questions about a specific dental insurance plan</a> or predict what level of coverage for a particular procedure will be. People should contact their employer’s benefits department, dental insurance plan, or the third-party payer of a health plan for any questions about coverage. </p></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div><div class=\"et_pb_section et_pb_section_2 kbs-welcome-section et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_2 et_pb_equal_columns et_pb_gutters3\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_1_2 et_pb_column_3 kbs-content-col et_pb_css_mix_blend_mode_passthrough\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_3 kbs-body-text kbs-heading-title et_pb_text_align_justified et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h2>Finding the Right Dental Plan</h2>\n<p>When selecting a dental insurance plan, people should consider several factors to find a plan that best suits their needs. The first step to finding the right dental plan involves evaluating needs. Young, single adults with good dental health and no family history of oral problems will have different dental insurance needs than a family with a parent who has a family history of gum disease. The likelihood of more frequent visits to the dentist and more extensive treatments indicates the need for a more comprehensive dental insurance policy. Making a generalized list of dental and oral health needs can serve as a good benchmark for evaluating policies and anticipating overall costs.</p>\n<p>It is also important to understand the different types of dental insurance plans since each will have varying out-of-pocket costs, benefits, deductibles, and more. Typically dental plans are divided into Preferred Provider Organizations (PPO), Dental Health Maintenance Organization (DHMO), discount dental plans (DDP), and Managed Fee-for-Service Plans. Once people determine the available plans, they should also consider their budget and the covered procedures, waiting periods, and annual limits. Taking the time to evaluate dental needs, budget, and anticipated level of care can make choosing the right dental plan easier.</p>\n<p><strong>“When selecting a dental insurance plan, people should consider several factors to find a plan that best suits their needs.”</strong></p></div>\n\t\t\t</div>\n\t\t\t</div><div class=\"et_pb_column et_pb_column_1_2 et_pb_column_4 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_4 kbs-body-text kbs-heading-title et_pb_text_align_justified et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h2>Coverage Under Dental Plans</h2>\n<p>It is important to know what each type of dental insurance plan covers and does not cover. If an issue does arise, dental insurance will usually help cover a portion of the treatment cost, so people do not have to pay the full bill by themselves. Carefully review each potential insurance policy to budget for expected and possible emergency dental expenses.</p>\n<p>Preventative dental care is usually 100% covered since it catches signs and symptoms of dental disease early and reduces the chance that a patient will need more complex treatment later. This will cover routine preventive and diagnostic care, such as cleanings and exams. Most plans have limits of coverage. Not all dental plans include coverage for orthodontic services, so people should carefully read the details of their plan. If unsure whether dental insurance covers preventative dental care or orthodontic services, people should call their provider to learn more about the plan details.</p>\n<p><strong>“If unsure whether dental insurance covers preventative dental care or orthodontic services, people should call their provider to learn more about the plan details.”</strong></p></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div><div class=\"et_pb_section et_pb_section_3 kbs-process-section et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_3\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_1_2 et_pb_column_5 et_pb_css_mix_blend_mode_passthrough\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_5 kbs-body-text kbs-heading-title center et_pb_text_align_left et_pb_bg_layout_dark\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h2>Dental Insurance Through Employers</h2>\n<p>Most dental insurance plans follow the 100-80-50 coverage structure. That means the plan covers preventative care at 100%, basic procedures at 80%, and major procedures at 50%. Sometimes major procedures have a larger copayment. Some dental plans do not cover some procedures, so people must check with their insurance provider for more information.</p>\n<p>Employer-sponsored health insurance is the primary source of coverage for people in the United States. People should carefully read the details of an employer’s dental insurance plan to determine whether the care they require is covered and at what percentage. Call the insurance provider directly with any questions or concerns.</p>\n<p><strong>“If your employer provides dental insurance, carefully read the details of your plan to determine if the care you require comes covered by the plan, and at what percentage.”</strong></p></div>\n\t\t\t</div>\n\t\t\t</div><div class=\"et_pb_column et_pb_column_1_2 et_pb_column_6 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_6 kbs-body-text kbs-heading-title center et_pb_text_align_left et_pb_bg_layout_dark\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h2>Dental Insurance Fees</h2>\n<p>Like health insurance plans in the United States, dental insurance plans come with costs, such as deductibles and copays. A deductible is a minimum amount that a person must pay before the insurance policy pays for anything. The deductible will vary depending on the type of dental insurance. Once the patient pays the deductible, their insurance plan will pay for the remaining costs.</p>\n<p>Patients may also have to pay a preset amount, called a co-pay, before receiving a service or treatment covered by your insurance provider. The co-pay is usually due to the dentist at the time of the service. People will have to pay it even after they reach their deductible.</p>\n<p><strong>“Similar to health insurance plans in the United States, dental insurance plans come with costs.”</strong></p></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div><div class=\"et_pb_section et_pb_section_4 kbs-reviews-section et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_4\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_4_4 et_pb_column_7 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_7 kbs-body-text kbs-heading-title center et_pb_text_align_center et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h2>Frequently Asked Questions</h2></div>\n\t\t\t</div><div class=\"et_pb_module et_pb_accordion et_pb_accordion_0 kbs-body-text\" id=\"kbs-faqs\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_toggle et_pb_module et_pb_accordion_item et_pb_accordion_item_0 et_pb_toggle_open\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<h3 class=\"et_pb_toggle_title\">Why should I get dental insurance?</h3>\n\t\t\t\t<div class=\"et_pb_toggle_content clearfix\"><p>Oral health plays an important role in overall health. Like healthcare, dental care can be costly, particularly with procedures required beyond the bi-annual check-up. Dental insurance provides peace of mind that procedures will be covered without causing financial hardship.</p></div>\n\t\t\t</div><div class=\"et_pb_toggle et_pb_module et_pb_accordion_item et_pb_accordion_item_1 et_pb_toggle_close\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<h3 class=\"et_pb_toggle_title\">Who needs dental insurance?</h3>\n\t\t\t\t<div class=\"et_pb_toggle_content clearfix\"><p>Everyone should consider dental insurance. Dental insurance can help lower the costs of maintaining a healthy mouth. It can help everyone by preventing oral health problems before they start.</p></div>\n\t\t\t</div><div class=\"et_pb_toggle et_pb_module et_pb_accordion_item et_pb_accordion_item_2 et_pb_toggle_close\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<h3 class=\"et_pb_toggle_title\">What is Preferred Provider Organizations (PPO) insurance?</h3>\n\t\t\t\t<div class=\"et_pb_toggle_content clearfix\"><p>A PPO plan is regular indemnity insurance combined with a network of dentists under contract with the insurance company to deliver services for set fees. Patients with PPOs must select a dentist from a network of preferred dental providers. Non-contracted dentists who are not in the insurance network may have higher or lower fees than the plan allows.</p>\n<p> </p></div>\n\t\t\t</div><div class=\"et_pb_toggle et_pb_module et_pb_accordion_item et_pb_accordion_item_3 et_pb_toggle_close\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<h3 class=\"et_pb_toggle_title\">What is Dental Health Maintenance Organization (DHMO) insurance?</h3>\n\t\t\t\t<div class=\"et_pb_toggle_content clearfix\"><p>A DHMO plan is a type of “managed care” insurance. With DMHOs, a network of qualified dentists provide comprehensive and affordable care for dental patients. Patients choose a dentist from the network and pay a low monthly premium to receive services at little or no cost. Some services may require a copayment.</p>\n<p> </p></div>\n\t\t\t</div><div class=\"et_pb_toggle et_pb_module et_pb_accordion_item et_pb_accordion_item_4 et_pb_toggle_close\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<h3 class=\"et_pb_toggle_title\">What is a discount dental plan (DDP)?</h3>\n\t\t\t\t<div class=\"et_pb_toggle_content clearfix\"><p>Discount dental plans (DDPs) are not traditional insurance plans. Patients pay the cost of treatment at the contracted rate determined by the plan. No dental claim forms are filed after receiving services. Members of DDPs make monthly or annual payments and may receive unlimited dental care from dentists who participate in the dental network, at discount prices based on a set fee schedule.</p></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\t\t</div>\n\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\n\t\t\t\t</article>\n\n\t\t\t\n\n",
+"headerTb": "307"
+}

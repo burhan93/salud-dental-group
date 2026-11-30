@@ -1,0 +1,238 @@
+[
+ {
+  "key": "index",
+  "path": "/"
+ },
+ {
+  "key": "about-us",
+  "path": "/about-us/"
+ },
+ {
+  "key": "blog",
+  "path": "/blog/"
+ },
+ {
+  "key": "contact-us",
+  "path": "/contact-us/"
+ },
+ {
+  "key": "dental-insurance",
+  "path": "/dental-insurance/"
+ },
+ {
+  "key": "location",
+  "path": "/location/"
+ },
+ {
+  "key": "location__albuquerque-nm",
+  "path": "/location/albuquerque-nm/"
+ },
+ {
+  "key": "location__bernalillo",
+  "path": "/location/bernalillo/"
+ },
+ {
+  "key": "location__chaparral",
+  "path": "/location/chaparral/"
+ },
+ {
+  "key": "patient-information",
+  "path": "/patient-information/"
+ },
+ {
+  "key": "privacy-policy",
+  "path": "/privacy-policy/"
+ },
+ {
+  "key": "services",
+  "path": "/services/"
+ },
+ {
+  "key": "services__childrens-dentistry",
+  "path": "/services/childrens-dentistry/"
+ },
+ {
+  "key": "services__clear-aligners",
+  "path": "/services/clear-aligners/"
+ },
+ {
+  "key": "services__clear-braces",
+  "path": "/services/clear-braces/"
+ },
+ {
+  "key": "services__cosmetic-dentistry",
+  "path": "/services/cosmetic-dentistry/"
+ },
+ {
+  "key": "services__custom-night-guards",
+  "path": "/services/custom-night-guards/"
+ },
+ {
+  "key": "services__dental-bonding",
+  "path": "/services/dental-bonding/"
+ },
+ {
+  "key": "services__dental-bridges",
+  "path": "/services/dental-bridges/"
+ },
+ {
+  "key": "services__dental-checkup",
+  "path": "/services/dental-checkup/"
+ },
+ {
+  "key": "services__dental-cleaning-and-examinations",
+  "path": "/services/dental-cleaning-and-examinations/"
+ },
+ {
+  "key": "services__dental-crowns",
+  "path": "/services/dental-crowns/"
+ },
+ {
+  "key": "services__dental-fillings",
+  "path": "/services/dental-fillings/"
+ },
+ {
+  "key": "services__dental-implant-restoration",
+  "path": "/services/dental-implant-restoration/"
+ },
+ {
+  "key": "services__dental-implant-surgery",
+  "path": "/services/dental-implant-surgery/"
+ },
+ {
+  "key": "services__dental-implants",
+  "path": "/services/dental-implants/"
+ },
+ {
+  "key": "services__dental-inlays-and-onlays",
+  "path": "/services/dental-inlays-and-onlays/"
+ },
+ {
+  "key": "services__dental-restorations",
+  "path": "/services/dental-restorations/"
+ },
+ {
+  "key": "services__dental-sealants",
+  "path": "/services/dental-sealants/"
+ },
+ {
+  "key": "services__dental-veneers-and-dental-laminates",
+  "path": "/services/dental-veneers-and-dental-laminates/"
+ },
+ {
+  "key": "services__denture-relining",
+  "path": "/services/denture-relining/"
+ },
+ {
+  "key": "services__dentures-and-partial-dentures",
+  "path": "/services/dentures-and-partial-dentures/"
+ },
+ {
+  "key": "services__early-orthodontic-treatment",
+  "path": "/services/early-orthodontic-treatment/"
+ },
+ {
+  "key": "services__emergency-dentistry",
+  "path": "/services/emergency-dentistry/"
+ },
+ {
+  "key": "services__family-dentistry",
+  "path": "/services/family-dentistry/"
+ },
+ {
+  "key": "services__full-mouth-reconstruction",
+  "path": "/services/full-mouth-reconstruction/"
+ },
+ {
+  "key": "services__general-dentistry",
+  "path": "/services/general-dentistry/"
+ },
+ {
+  "key": "services__gum-contouring",
+  "path": "/services/gum-contouring/"
+ },
+ {
+  "key": "services__gum-disease-treatment",
+  "path": "/services/gum-disease-treatment/"
+ },
+ {
+  "key": "services__immediate-dentures",
+  "path": "/services/immediate-dentures/"
+ },
+ {
+  "key": "services__implant-supported-dentures",
+  "path": "/services/implant-supported-dentures/"
+ },
+ {
+  "key": "services__invisalign",
+  "path": "/services/invisalign/"
+ },
+ {
+  "key": "services__laser-dentistry",
+  "path": "/services/laser-dentistry/"
+ },
+ {
+  "key": "services__mouth-guards",
+  "path": "/services/mouth-guards/"
+ },
+ {
+  "key": "services__oral-cancer-screening",
+  "path": "/services/oral-cancer-screening/"
+ },
+ {
+  "key": "services__oral-surgery",
+  "path": "/services/oral-surgery/"
+ },
+ {
+  "key": "services__preventative-dental-care",
+  "path": "/services/preventative-dental-care/"
+ },
+ {
+  "key": "services__restorative-dentistry",
+  "path": "/services/restorative-dentistry/"
+ },
+ {
+  "key": "services__root-canal-treatment",
+  "path": "/services/root-canal-treatment/"
+ },
+ {
+  "key": "services__root-scaling-and-planing",
+  "path": "/services/root-scaling-and-planing/"
+ },
+ {
+  "key": "services__same-day-dentistry",
+  "path": "/services/same-day-dentistry/"
+ },
+ {
+  "key": "services__sedation-dentistry",
+  "path": "/services/sedation-dentistry/"
+ },
+ {
+  "key": "services__smile-makeover",
+  "path": "/services/smile-makeover/"
+ },
+ {
+  "key": "services__snap-on-smile",
+  "path": "/services/snap-on-smile/"
+ },
+ {
+  "key": "services__teeth-whitening",
+  "path": "/services/teeth-whitening/"
+ },
+ {
+  "key": "services__tooth-extraction",
+  "path": "/services/tooth-extraction/"
+ },
+ {
+  "key": "services__wisdom-teeth-removal",
+  "path": "/services/wisdom-teeth-removal/"
+ },
+ {
+  "key": "special-offers",
+  "path": "/special-offers/"
+ },
+ {
+  "key": "thank-you",
+  "path": "/thank-you/"
+ }
+]

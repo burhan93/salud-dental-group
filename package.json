@@ -1,18 +1,20 @@
 {
   "name": "salud-dental-group",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Salud Dental Group website (Next.js migration of saluddentalgroupnm.com)",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "audit:w3c": "node scripts/audit/w3c.mjs",
+    "audit:a11y": "node scripts/audit/a11y.cjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/burhan93/salud-dental-group.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "bugs": {
     "url": "https://github.com/burhan93/salud-dental-group/issues"
   },
@@ -25,5 +27,9 @@
     "next": "^15.5.29",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
   }
 }

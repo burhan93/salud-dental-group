@@ -1,0 +1,15 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 09:29:23 GMT
+content-type: application/rss+xml; charset=UTF-8
+link: <https://www.saluddentalgroupnm.com/wp-json/>; rel="https://api.w.org/", <https://www.saluddentalgroupnm.com/wp-json/wp/v2/tags/3>; rel="alternate"; title="JSON"; type="application/json"
+last-modified: Mon, 30 Nov 2026 08:43:29 GMT
+etag: "b341647c20d0d599e32ff7ca3cb36308"
+x-httpd: 1
+cache-control: max-age=0,no-store
+host-header: 6b7412fb82ca5edfd0917e3957f05d89
+x-proxy-cache: MISS
+x-proxy-cache-info: 0 NC:000000 UP:
+

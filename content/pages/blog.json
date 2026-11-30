@@ -1,0 +1,113 @@
+{
+"url": "https://www.saluddentalgroupnm.com/blog/",
+"path": "/blog/",
+"key": "blog",
+"pageId": 3736,
+"title": "Blog | Salud Dental Group NM",
+"meta": [
+{
+"name": "robots",
+"content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+},
+{
+"property": "og:locale",
+"content": "en_US"
+},
+{
+"property": "og:type",
+"content": "article"
+},
+{
+"property": "og:title",
+"content": "Blog | Salud Dental Group NM"
+},
+{
+"property": "og:url",
+"content": "https://www.saluddentalgroupnm.com/blog/"
+},
+{
+"property": "og:site_name",
+"content": "Salud Dental Group NM"
+},
+{
+"property": "article:modified_time",
+"content": "2026-10-30T14:13:30+00:00"
+},
+{
+"property": "og:image",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/welcome-cover.webp"
+},
+{
+"property": "og:image:width",
+"content": "880"
+},
+{
+"property": "og:image:height",
+"content": "576"
+},
+{
+"property": "og:image:type",
+"content": "image/webp"
+},
+{
+"name": "twitter:card",
+"content": "summary_large_image"
+},
+{
+"name": "twitter:label1",
+"content": "Est. reading time"
+},
+{
+"name": "twitter:data1",
+"content": "1 minute"
+},
+{
+"name": "theme-color",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-navbutton-color",
+"content": "#8cc63f"
+},
+{
+"name": "apple-mobile-web-app-status-bar-style",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-TileImage",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"links": [
+{
+"rel": "canonical",
+"href": "https://www.saluddentalgroupnm.com/blog/"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "32x32"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "192x192"
+},
+{
+"rel": "apple-touch-icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"jsonld": [
+"{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/blog\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/blog\\/\",\"name\":\"Blog | Salud Dental Group NM\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\"},\"datePublished\":\"2026-10-30T13:31:21+00:00\",\"dateModified\":\"2026-10-30T14:13:30+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/blog\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.saluddentalgroupnm.com\\/blog\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/blog\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Blog\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"name\":\"Salud Dental Group NM\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.saluddentalgroupnm.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\",\"name\":\"Salud Dental Group NM\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"contentUrl\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"width\":214,\"height\":102,\"caption\":\"Salud Dental Group NM\"},\"image\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\"}}]}",
+"\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalOrganization\",\n  \"@id\": \"https://www.saluddentalgroupnm.com/#organization\",\n  \"name\": \"Salud Dental Group\",\n  \"alternateName\": \"Salud Dental Group NM\",\n  \"url\": \"https://www.saluddentalgroupnm.com/\",\n  \"logo\": {\n    \"@type\": \"ImageObject\",\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\",\n    \"url\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"contentUrl\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"caption\": \"Salud Dental Group\"\n  },\n  \"image\": {\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\"\n  },\n  \"description\": \"Salud Dental Group offers family-friendly dental care in Albuquerque, Chaparral, and Bernalillo, NM, including preventive, cosmetic, and restorative dentistry for every generation.\",\n  \"slogan\": \"Bringing Healthier Smiles to Every Generation\",\n  \"medicalSpecialty\": \"Dentistry\",\n  \"areaServed\": [\n    { \"@type\": \"City\", \"name\": \"Albuquerque, NM\" },\n    { \"@type\": \"City\", \"name\": \"Chaparral, NM\" },\n    { \"@type\": \"City\", \"name\": \"Bernalillo, NM\" }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/saluddentalgroup\",\n    \"https://www.yelp.com/biz/salud-dental-group-albuquerque-2\"\n  ]\n}\n"
+],
+"jsonldInMain": [],
+"htmlClass": "",
+"bodyClass": "wp-singular page-template-default page page-id-3736 wp-theme-Divi wp-child-theme-saluddentalgroupnm et-tb-has-template et-tb-has-header et-tb-has-footer ally-default et_button_left et_button_icon_visible et_pb_button_helper_class et_cover_background et_pb_gutter linux et_pb_gutters2 et_pb_pagebuilder_layout et_smooth_scroll et_no_sidebar et_divi_theme et-db",
+"datePublished": "2026-10-30T13:31:21",
+"dateModified": "2026-10-30T14:13:30",
+"linkOptions": [],
+"html": "\n\n\n\t\t\t\n\t\t\t\t<article class=\"post-3736 page type-page status-publish\" id=\"post-3736\">\n\n\t\t\t\t\n\t\t\t\t\t<div class=\"entry-content\">\n\t\t\t\t\t<div class=\"et-l et-l--post\">\n\t\t\t<div class=\"et_builder_inner_content et_pb_gutters2\">\n\t\t<div class=\"et_pb_section et_pb_section_0 et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_0\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_4_4 et_pb_column_0 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_0 kbs-body-text et_pb_text_align_center et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h1>Blog</h1></div>\n\t\t\t</div><div class=\"et_pb_module et_pb_text et_pb_text_1 kbs-body-text et_pb_text_align_center et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><p><strong>Disclaimer – Use At Your Own Risk:</strong> The content on this blog is for general educational purposes only and is not a substitute for professional dental advice, diagnosis, or treatment. Every patient is different, so please consult your dentist before making decisions about your oral health.</p></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div><div class=\"et_pb_section et_pb_section_1 kbs-welcome-section et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_1 et_pb_equal_columns et_pb_gutters2\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_3_4 et_pb_column_1 kbs-content-col et_pb_css_mix_blend_mode_passthrough\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_code et_pb_code_0\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_code_inner\"><p>Sorry, no posts matched your criteria.</p></div>\n\t\t\t</div>\n\t\t\t</div><div class=\"et_pb_column et_pb_column_1_4 et_pb_column_2 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_sidebar_0 blog-sidebar et_pb_widget_area clearfix et_pb_widget_area_left et_pb_bg_layout_light et_pb_sidebar_no_border\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_widget widget_block widget_search\" id=\"block-2\"><form action=\"/\" class=\"wp-block-search__button-outside wp-block-search__text-button wp-block-search\" method=\"get\" role=\"search\"><label class=\"wp-block-search__label\" for=\"wp-block-search__input-1\">Search</label><div class=\"wp-block-search__inside-wrapper\"><input class=\"wp-block-search__input\" id=\"wp-block-search__input-1\" name=\"s\" placeholder=\"\" required=\"\" type=\"search\" value=\"\"/><button aria-label=\"Search\" class=\"wp-block-search__button wp-element-button\" type=\"submit\">Search</button></div></form></div><div class=\"et_pb_widget widget_block\" id=\"block-3\"><div class=\"wp-block-group is-layout-flow wp-block-group-is-layout-flow\"><h2 class=\"wp-block-heading\">Recent Posts</h2><ul class=\"wp-block-latest-posts__list wp-block-latest-posts is-layout-flow wp-block-latest-posts-is-layout-flow\"></ul></div></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\t\t</div>\n\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\n\t\t\t\t</article>\n\n\t\t\t\n\n",
+"headerTb": "307"
+}

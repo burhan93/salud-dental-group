@@ -1,0 +1,106 @@
+{
+ "base": "https://www.saluddentalgroupnm.com",
+ "date": "2026-11-30T09:52:53.258Z",
+ "results": [
+  {
+   "name": "desktop dropdown opens on hover (et-show-dropdown)",
+   "pass": true,
+   "detail": "visible=true"
+  },
+  {
+   "name": "sticky header after scroll",
+   "pass": true,
+   "detail": "fixed"
+  },
+  {
+   "name": "row structure classes (et_pb_row_1-4_3-4 / et_pb_row_4col)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "accordion: click opens item, closes previous",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "services carousel: Swiper initialised with 6 labelled bullets",
+   "pass": true,
+   "detail": "Teeth Whitening|Dental Implants|Pediatric Dentistry|Dental Veneers|General Dentistry|Sedation Dentistry"
+  },
+  {
+   "name": "services carousel: clicking \"Dental Implants\" bullet changes slide",
+   "pass": true,
+   "detail": "Dental Implants"
+  },
+  {
+   "name": "testimonials: Swiper initialised",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "masonry logo grid laid out in 6 columns at desktop",
+   "pass": true,
+   "detail": "0%,16.802%,33.604%,50.406%,67.208%,84.01%,0%"
+  },
+  {
+   "name": "locations accordion switches map",
+   "pass": true,
+   "detail": "albuquerque->bernalillo"
+  },
+  {
+   "name": "appointment popup opens from \"Request An Appointment\" button and closes",
+   "pass": true,
+   "detail": "open=true closed=true"
+  },
+  {
+   "name": "a11y toolbar: open + increase text adds body class",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "scroll-to-top button appears after 800px",
+   "pass": true,
+   "detail": "et_pb_scroll_top et-pb-icon et-visible"
+  },
+  {
+   "name": "form: submit disabled until SMS consent checked",
+   "pass": true,
+   "detail": "true/false"
+  },
+  {
+   "name": "form: empty submit shows 5 \"Please fill out this field.\" tips",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "name": "form: phone mask formats (999) 999-9999",
+   "pass": true,
+   "detail": "(505) 555-1234"
+  },
+  {
+   "name": "form: date picker opens and selects a date (\"F dS, Y\")",
+   "pass": true,
+   "detail": "November 30th, 2026"
+  },
+  {
+   "name": "form: time picker limits to 08:00 AM-05:00 PM and selects",
+   "pass": true,
+   "detail": "10 slots, value=10:00 AM"
+  },
+  {
+   "name": "mobile: hamburger opens #mobile_menu1",
+   "pass": true,
+   "detail": "mobile_nav opened"
+  },
+  {
+   "name": "mobile: sub-menu toggle (.open-sub) opens Services",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no uncaught JavaScript errors",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

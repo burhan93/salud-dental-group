@@ -20,6 +20,8 @@ def fname(url):
 def norm_url(u, host):
     if host and u.startswith(host):
         u = PROD + u[len(host):]
+    if u.startswith("/") and not u.startswith("//"):
+        u = PROD + u  # host-relative links resolve to the same production URL
     return u
 
 

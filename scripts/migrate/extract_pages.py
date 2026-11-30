@@ -145,6 +145,19 @@ def strip_host(s):
     return s.replace(HOST + "/", "/").replace(HOST, "/").replace(HOST.replace("/", "\\/") + "\\/", "\\/")
 
 
+URL_ATTRS = ("href", "src", "srcset", "action", "data-src", "data-link", "data-href", "poster", "style")
+
+
+def relativize_attrs(root):
+    """Make same-site URLs host-relative in URL-bearing attributes only.
+    Visible text (e.g. a URL written out in the Privacy Policy) is left untouched."""
+    for el in root.find_all(True):
+        for a in URL_ATTRS:
+            v = el.get(a)
+            if isinstance(v, str) and HOST in v:
+                el[a] = strip_host(v)
+
+
 def clean_main(main):
     for c in main.find_all(string=lambda t: isinstance(t, Comment)):
         c.extract()
@@ -224,8 +237,8 @@ def main_run():
             part = soup.select_one(sel)
             if part:
                 clean_main(part)
+        relativize_attrs(main)
         inner = main.decode_contents()
-        inner = strip_host(inner)
         p = api.get(url, {})
         rec = {
             "url": url,

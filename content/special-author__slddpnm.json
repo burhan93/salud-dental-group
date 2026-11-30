@@ -1,0 +1,92 @@
+{
+"url": "https://www.saluddentalgroupnm.com/author/slddpnm/",
+"path": "/author/slddpnm/",
+"key": "author__slddpnm",
+"pageId": null,
+"title": "Salud Dental Group, Author at Salud Dental Group NM",
+"meta": [
+{
+"name": "robots",
+"content": "noindex, follow"
+},
+{
+"property": "og:locale",
+"content": "en_US"
+},
+{
+"property": "og:type",
+"content": "profile"
+},
+{
+"property": "og:title",
+"content": "Salud Dental Group, Author at Salud Dental Group NM"
+},
+{
+"property": "og:site_name",
+"content": "Salud Dental Group NM"
+},
+{
+"property": "og:image",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/welcome-cover.webp"
+},
+{
+"property": "og:image:width",
+"content": "880"
+},
+{
+"property": "og:image:height",
+"content": "576"
+},
+{
+"property": "og:image:type",
+"content": "image/webp"
+},
+{
+"name": "twitter:card",
+"content": "summary_large_image"
+},
+{
+"name": "theme-color",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-navbutton-color",
+"content": "#8cc63f"
+},
+{
+"name": "apple-mobile-web-app-status-bar-style",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-TileImage",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"links": [
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "32x32"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "192x192"
+},
+{
+"rel": "apple-touch-icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"jsonld": [
+"{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"name\":\"Salud Dental Group NM\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.saluddentalgroupnm.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\",\"name\":\"Salud Dental Group NM\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"contentUrl\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"width\":214,\"height\":102,\"caption\":\"Salud Dental Group NM\"},\"image\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\"}}]}",
+"\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalOrganization\",\n  \"@id\": \"https://www.saluddentalgroupnm.com/#organization\",\n  \"name\": \"Salud Dental Group\",\n  \"alternateName\": \"Salud Dental Group NM\",\n  \"url\": \"https://www.saluddentalgroupnm.com/\",\n  \"logo\": {\n    \"@type\": \"ImageObject\",\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\",\n    \"url\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"contentUrl\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"caption\": \"Salud Dental Group\"\n  },\n  \"image\": {\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\"\n  },\n  \"description\": \"Salud Dental Group offers family-friendly dental care in Albuquerque, Chaparral, and Bernalillo, NM, including preventive, cosmetic, and restorative dentistry for every generation.\",\n  \"slogan\": \"Bringing Healthier Smiles to Every Generation\",\n  \"medicalSpecialty\": \"Dentistry\",\n  \"areaServed\": [\n    { \"@type\": \"City\", \"name\": \"Albuquerque, NM\" },\n    { \"@type\": \"City\", \"name\": \"Chaparral, NM\" },\n    { \"@type\": \"City\", \"name\": \"Bernalillo, NM\" }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/saluddentalgroup\",\n    \"https://www.yelp.com/biz/salud-dental-group-albuquerque-2\"\n  ]\n}\n"
+],
+"jsonldInMain": [],
+"htmlClass": "",
+"bodyClass": "archive author author-slddpnm author-1 wp-theme-Divi wp-child-theme-saluddentalgroupnm et-tb-has-template et-tb-has-header et-tb-has-footer ally-default et_button_left et_button_icon_visible et_pb_button_helper_class et_cover_background et_pb_gutter linux et_pb_gutters2 et_smooth_scroll et_right_sidebar et_divi_theme et-db",
+"datePublished": null,
+"dateModified": null,
+"linkOptions": [],
+"html": "\n\t<div class=\"container\">\n\t\t<div class=\"clearfix\" id=\"content-area\">\n\t\t\t<div id=\"left-area\">\n\t\t<div class=\"entry\">\n\t<h1 class=\"not-found-title\">No Results Found</h1>\n\t<p>The page you requested could not be found. Try refining your search, or use the navigation above to locate the post.</p>\n</div>\n\t\t\t</div>\n\n\t\t\t\t<div id=\"sidebar\">\n\t\t<div class=\"et_pb_widget widget_block widget_search\" id=\"block-2\"><form action=\"/\" class=\"wp-block-search__button-outside wp-block-search__text-button wp-block-search\" method=\"get\" role=\"search\"><label class=\"wp-block-search__label\" for=\"wp-block-search__input-1\">Search</label><div class=\"wp-block-search__inside-wrapper\"><input class=\"wp-block-search__input\" id=\"wp-block-search__input-1\" name=\"s\" placeholder=\"\" required=\"\" type=\"search\" value=\"\"/><button aria-label=\"Search\" class=\"wp-block-search__button wp-element-button\" type=\"submit\">Search</button></div></form></div><div class=\"et_pb_widget widget_block\" id=\"block-3\"><div class=\"wp-block-group is-layout-flow wp-block-group-is-layout-flow\"><h2 class=\"wp-block-heading\">Recent Posts</h2><ul class=\"wp-block-latest-posts__list wp-block-latest-posts is-layout-flow wp-block-latest-posts-is-layout-flow\"></ul></div></div>\t</div>\n\t\t</div>\n\t</div>\n"
+}

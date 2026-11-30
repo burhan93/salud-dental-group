@@ -1,0 +1,113 @@
+{
+"url": "https://www.saluddentalgroupnm.com/privacy-policy/",
+"path": "/privacy-policy/",
+"key": "privacy-policy",
+"pageId": 3,
+"title": "Privacy Policy | Salud Dental Group NM",
+"meta": [
+{
+"name": "robots",
+"content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+},
+{
+"property": "og:locale",
+"content": "en_US"
+},
+{
+"property": "og:type",
+"content": "article"
+},
+{
+"property": "og:title",
+"content": "Privacy Policy | Salud Dental Group NM"
+},
+{
+"property": "og:url",
+"content": "https://www.saluddentalgroupnm.com/privacy-policy/"
+},
+{
+"property": "og:site_name",
+"content": "Salud Dental Group NM"
+},
+{
+"property": "article:modified_time",
+"content": "2026-11-19T09:02:12+00:00"
+},
+{
+"property": "og:image",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/welcome-cover.webp"
+},
+{
+"property": "og:image:width",
+"content": "880"
+},
+{
+"property": "og:image:height",
+"content": "576"
+},
+{
+"property": "og:image:type",
+"content": "image/webp"
+},
+{
+"name": "twitter:card",
+"content": "summary_large_image"
+},
+{
+"name": "twitter:label1",
+"content": "Est. reading time"
+},
+{
+"name": "twitter:data1",
+"content": "5 minutes"
+},
+{
+"name": "theme-color",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-navbutton-color",
+"content": "#8cc63f"
+},
+{
+"name": "apple-mobile-web-app-status-bar-style",
+"content": "#8cc63f"
+},
+{
+"name": "msapplication-TileImage",
+"content": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"links": [
+{
+"rel": "canonical",
+"href": "https://www.saluddentalgroupnm.com/privacy-policy/"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "32x32"
+},
+{
+"rel": "icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp",
+"sizes": "192x192"
+},
+{
+"rel": "apple-touch-icon",
+"href": "https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp"
+}
+],
+"jsonld": [
+"{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/privacy-policy\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/privacy-policy\\/\",\"name\":\"Privacy Policy | Salud Dental Group NM\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\"},\"datePublished\":\"2026-10-08T11:51:20+00:00\",\"dateModified\":\"2026-11-19T09:02:12+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/privacy-policy\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.saluddentalgroupnm.com\\/privacy-policy\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/privacy-policy\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Privacy Policy\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#website\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"name\":\"Salud Dental Group NM\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.saluddentalgroupnm.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#organization\",\"name\":\"Salud Dental Group NM\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"contentUrl\":\"https:\\/\\/www.saluddentalgroupnm.com\\/wp-content\\/uploads\\/logo.webp\",\"width\":214,\"height\":102,\"caption\":\"Salud Dental Group NM\"},\"image\":{\"@id\":\"https:\\/\\/www.saluddentalgroupnm.com\\/#\\/schema\\/logo\\/image\\/\"}}]}",
+"\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MedicalOrganization\",\n  \"@id\": \"https://www.saluddentalgroupnm.com/#organization\",\n  \"name\": \"Salud Dental Group\",\n  \"alternateName\": \"Salud Dental Group NM\",\n  \"url\": \"https://www.saluddentalgroupnm.com/\",\n  \"logo\": {\n    \"@type\": \"ImageObject\",\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\",\n    \"url\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"contentUrl\": \"https://www.saluddentalgroupnm.com/wp-content/uploads/logo.webp\",\n    \"caption\": \"Salud Dental Group\"\n  },\n  \"image\": {\n    \"@id\": \"https://www.saluddentalgroupnm.com/#logo\"\n  },\n  \"description\": \"Salud Dental Group offers family-friendly dental care in Albuquerque, Chaparral, and Bernalillo, NM, including preventive, cosmetic, and restorative dentistry for every generation.\",\n  \"slogan\": \"Bringing Healthier Smiles to Every Generation\",\n  \"medicalSpecialty\": \"Dentistry\",\n  \"areaServed\": [\n    { \"@type\": \"City\", \"name\": \"Albuquerque, NM\" },\n    { \"@type\": \"City\", \"name\": \"Chaparral, NM\" },\n    { \"@type\": \"City\", \"name\": \"Bernalillo, NM\" }\n  ],\n  \"sameAs\": [\n    \"https://www.facebook.com/saluddentalgroup\",\n    \"https://www.yelp.com/biz/salud-dental-group-albuquerque-2\"\n  ]\n}\n"
+],
+"jsonldInMain": [],
+"htmlClass": "",
+"bodyClass": "privacy-policy wp-singular page-template-default page page-id-3 wp-theme-Divi wp-child-theme-saluddentalgroupnm et-tb-has-template et-tb-has-header et-tb-has-footer ally-default et_button_left et_button_icon_visible et_pb_button_helper_class et_cover_background et_pb_gutter linux et_pb_gutters2 et_pb_pagebuilder_layout et_smooth_scroll et_no_sidebar et_divi_theme et-db",
+"datePublished": "2026-10-08T11:51:20",
+"dateModified": "2026-11-19T09:02:12",
+"linkOptions": [],
+"html": "\n\n\n\t\t\t\n\t\t\t\t<article class=\"post-3 page type-page status-publish\" id=\"post-3\">\n\n\t\t\t\t\n\t\t\t\t\t<div class=\"entry-content\">\n\t\t\t\t\t<div class=\"et-l et-l--post\">\n\t\t\t<div class=\"et_builder_inner_content et_pb_gutters2\">\n\t\t<div class=\"et_pb_section et_pb_section_0 et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_0\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_4_4 et_pb_column_0 et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_0 kbs-body-text et_pb_text_align_center et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\"><h1>Privacy Policy</h1></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div><div class=\"et_pb_section et_pb_section_1 kbs-welcome-section et_pb_with_background et_section_regular\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_row et_pb_row_1 et_pb_equal_columns et_pb_gutters3\">\n\t\t\t\t<div class=\"et_pb_column et_pb_column_4_4 et_pb_column_1 kbs-content-col et_pb_css_mix_blend_mode_passthrough et-last-child\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_module et_pb_text et_pb_text_1 kbs-body-text kbs-heading-title et_pb_text_align_justified et_pb_bg_layout_light\">\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t<div class=\"et_pb_text_inner\">Our website has been designed to provide information about our products and services. The information, tools, videos, social media links, reviews, and applications featured on our website are collectively referred to as “Salud Dental Group services”.<p></p>\n<h2>Salud Dental Group Privacy Policy</h2>\n<p>Our Privacy Policy was last updated on October 20, 2021. Our Privacy Policy covers any information that is collected about you and your activities while visiting our website, how that information is stored, and shared. Our Privacy Policy also covers the relationships we have with third parties and how your information may be shared with them.</p>\n<h2>What type of information do we collect?</h2>\n<p>When you visit our website, we collect any information that you give us. For example, if you fill out the contact form, that information will be stored on our website and sent to the appropriate contact at our company. We may also collect information through web beacons, cookies, and other analytics that shows us how you came to view our website and whether or not it was through an advertisement. Additionally, if you share one of our web pages or blogs through your social media account, we will collect information on that activity. We may also obtain information from publicly available sources on your browsing activity and interests.</p>\n<p>While we do not collect personally sensitive data, we may collect information on the device you are using to visit our website along with your geographic location in order to improve your user experience. From time to time, we or our partners may send a cookie or anonymous identifier to your device.</p>\n<p>When the law requires it, we obtain a consent before collecting and storing user information.</p>\n<h2>Partners that collect information</h2>\n<p>By visiting our website, your information may also be gathered by Google since we use Google Analytics to provide us with information about our website and the visitors to it. If you reached our site through a different search engine, information might be gathered by them, as well. This information is for analytical purposes and collected automatically when visiting our site. The information is not manually transferred and if you want more information on Google’s Privacy Policy, you can click <a href=\"http://www.google.com/intl/en/policies/privacy/\" rel=\"noopener\" target=\"_blank\">here</a>.</p>\n<h2>How the information is used</h2>\n<p>By understanding how a viewer came to visit our website and what they did there, we can improve the overall user experience of our visitors. By collecting data, we can conduct research and identify ways that we can improve. We may use it to make changes to our website in order to make it more user-friendly or to improve the content on our site. In the future, this information may be used to improve your experience specifically or to make recommendations about how we can assist you.</p>\n<p>If you filled out a contact form, your information would be used so that our team can reach out to you via email or a phone call. Additionally, if you sign up to be on our email list, your information will be used so that we can send communication to you. We may also use your information to provide you with promotional offers or incentives to use our products and services. This may be on our website or other places across the Internet and be provided directly by us or one of our advertising partners.</p>\n<h2>With whom we share the information</h2>\n<p>When we collect information about you, it is generally used for our purposes internally. We may share information with Google or our advertising partners for the purposes described above. We may also share your information with companies that provide services and support to us, as it pertains to them fulfilling their duties. If you comment on our blog posts or engage with us on social media, your profile information will be shared along with any comments that you post – typically this is viewable by the general public.</p>\n<p>We do not share any personal or sensitive information without your consent. However, there may be instances where we are required to share your information by law and if so, will comply as necessary.</p>\n<h2>Protecting your information</h2>\n<p>We have taken steps to protect your information by restricting the access to your information to only select employees that would need it in order to perform their job duties. We also review our collection and storage policies on a regular basis to determine if they need to be improved.</p>\n<h2>Your options</h2>\n<p>If you do not want us to contact you or if you do not want to receive our newsletters anymore, you can unsubscribe using the link at the bottom of our emails. If you do not want information collected about you and used throughout the web, from our website and others, you can opt-out by clicking the following links and going through the process.</p>\n<h3><a href=\"https://optout.networkadvertising.org/\" rel=\"noopener\" target=\"_blank\" title=\"Consumer Opt-Out\">Consumer Opt-Out</a></h3>\n<h3><a href=\"https://optout.aboutads.info/\" rel=\"noopener\" target=\"_blank\" title=\"Online Behavioral Advertising Opt-Out\">Online Behavioral Advertising Opt-Out</a></h3>\n<p>If you want, you can also change the settings on your browser to block all cookies. However, if you do that some of the opt-out services may no longer work.</p>\n<h2>Changes</h2>\n<p>If we update our Privacy Policy, it will be reflected here, on our website with a new effective date at the top of the page.</p>\n<h2>Website</h2>\n<p>We make every effort to ensure the accuracy, quality, ease of use, and technology of our website. Please do not hesitate to contact us with any creative suggestions or technical issues you might encounter. A list of pages included in this site is available <a href=\"/sitemap_index.xml\" rel=\"noopener\" target=\"_blank\" title=\"XML Sitemap\">here</a> on our sitemap.</p>\n<h2>How to reach us</h2>\n<p>If you have questions about our Privacy Policy or how we collect, store, and share data, you can email us using the form on our https://www.saluddentalgroupnm.com/contact-us/ or call <a href=\"tel:+1-505-833-1550\">(505) 833-1550</a>. We will be happy to answer your questions. Salud Dental Group is located at <a href=\"https://g.page/salud-dental-group-albuquerque?share\">3803 Atrisco Dr NW Ste D Albuquerque, NM 87120</a>. </p></div>\n\t\t\t</div>\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\n\t\t\t\t\n\t\t\t\t\n\t\t\t</div>\t\t</div>\n\t</div>\n\t\t\t\t\t\t</div>\n\n\t\t\t\t\n\t\t\t\t</article>\n\n\t\t\t\n\n",
+"headerTb": "307"
+}
