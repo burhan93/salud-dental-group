@@ -1,0 +1,22 @@
+{
+ "base": "https://www.saluddentalgroupnm.com",
+ "date": "2026-11-30T11:05:55.602Z",
+ "score": "0/3",
+ "results": [
+  {
+   "name": "1. navigate to a service via named menu links",
+   "pass": false,
+   "detail": "TimeoutError: locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('navigation', { name: 'Ma"
+  },
+  {
+   "name": "2. find Albuquerque address and phone in <main>",
+   "pass": false,
+   "detail": "TimeoutError: locator.getAttribute: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('main').getByRole("
+  },
+  {
+   "name": "3. complete appointment form by labels",
+   "pass": false,
+   "detail": "TimeoutError: locator.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('main').getByRole('form', { name: 'Contact form' }).getByLabel('Fu"
+  }
+ ]
+}

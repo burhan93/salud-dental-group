@@ -49,6 +49,9 @@ export function fixContent(html) {
   // Masonry overlay is a <span> containing a <div>; same class on a <div>.
   h = h.replace(/<span class="dnxte_ovl et_overlay"([^>]*)>(\s*<div class="dnxte-msnary-details"><\/div>)<\/span>/g,
     '<div class="dnxte_ovl et_overlay"$1>$2</div>');
+  // Informative images that had empty alt on WordPress (docs/alt-text-added.md).
+  h = h.replace(/<img alt="" ([^>]*src="\/wp-content\/uploads\/icon-google\.webp")/g, '<img alt="Google" $1');
+  h = h.replace(/<img alt="" ([^>]*src="\/wp-content\/uploads\/0general-dentistry-locations-img\.webp")/g, '<img alt="Dentist examining a patient in a dental chair" $1');
   // WordPress search widget: the theme hides the visible label; give the field a name.
   h = h.replace(/<input class="wp-block-search__input"/g, '<input aria-label="Search" class="wp-block-search__input"');
   h = fixIframes(h);

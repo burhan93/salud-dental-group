@@ -1,0 +1,32 @@
+# Phase C change log (after verified clone parity, commit d91f8e8)
+
+Every change: URL scope, old → new, reason, risk, approval. Visible changes are limited to the items the brief
+authorises (policies, footer compliance block, cookie bar, accessibility-toolbar tools, focus indicators).
+
+| # | Scope | Old | New | Reason | Visible? | Risk | Approval |
+|---|---|---|---|---|---|---|---|
+| C1 | all pages | `<div id="main-content">` | `<main id="main-content">` (same id/children) | WCAG 1.3.1, axe landmark-one-main / region | No | Low | Developer (a11y) |
+| C2 | all pages | 3 unlabeled `<nav class="et-menu-nav">` | `aria-label` "Main menu" / "About Salud Dental menu" / "Dental services menu" | axe landmark-unique | No | Low | Developer |
+| C3 | all pages | Skip link `tabindex="1"`; Divi smooth-scroll kept focus on the link | no positive tabindex; focus moves to `<main>` | WCAG 2.4.3, axe tabindex | No | Low | Developer |
+| C4 | all pages | viewport `maximum-scale=2.0, user-scalable=1` | `width=device-width, initial-scale=1` | WCAG 1.4.4 (zoom) | No | Low | Developer |
+| C5 | toggles/accordions (51 pages) | clickable `<h5>`/`<h3>` only | `<button aria-expanded aria-controls>` inside the heading (inherits styles) | WCAG 2.1.1, 4.1.2 | Focus ring only | Low | Developer |
+| C6 | desktop menus | hover-only dropdowns | open on keyboard focus, Escape closes innermost, `aria-haspopup/expanded` | WCAG 2.1.1 (brief: "opens on focus, Esc closes") | Focus ring only | Low | Developer |
+| C7 | mobile menu | `<span>` hamburger / sub-menu toggles | `role=button`, `tabindex=0`, labels, `aria-expanded`, Enter/Space | WCAG 2.1.1, 4.1.2 | No | Low | Developer |
+| C8 | appointment popup | plain div | `role=dialog aria-modal aria-labelledby`, focus moves in and returns, Escape closes, close control labelled | WCAG 2.4.3, 4.1.2 | No | Low | Developer |
+| C9 | carousels | bullets named "Go to slide N" but showing service names | accessible name = visible label | axe label-content-name-mismatch (2.5.3) | No | Low | Developer |
+| C10 | 5 pages with Google Maps | `<iframe width="100%">`, no title | `style="width:100%"`, `title="Google Map: Salud Dental Group <city> office"` | W3C + WCAG 4.1.2 | No | Low | Developer |
+| C11 | content | `target=""`, `<a target>` without href, `<span href>` around block content, `<span>` overlay containing `<div>`, duplicate IDs from nested Divi Essential wrappers | removed / same class on valid element / duplicates removed (first kept) | W3C errors | No (CSS-neutral, verified) | Low | Developer |
+| C12 | 404 & search sidebar | search input label hidden by theme | `aria-label="Search"` | axe label (critical) | No | Low | Developer |
+| C13 | /location/albuquerque-nm/ | 2 informative images with `alt=""` | alt added (see docs/alt-text-added.md) | WCAG 1.1.1 | No | Low | Developer |
+| C14 | all pages | One Click Accessibility toolbar (8 tools) | + "Reduce Motion", "Text Spacing" (same markup/style) + `prefers-reduced-motion` CSS | Brief §13 | Toolbar panel only | Low | Authorised |
+| C15 | all pages | GTM + GA4 loaded unconditionally | Consent Mode v2 defaults denied; cookie bar Allow/Deny/Preferences; tags only after Allow and only on production host; GPC = Deny; GTM `<noscript>` iframe removed | Brief §12, privacy | Cookie bar | Medium (analytics volume drops to consenting users) | Authorised; wording pending (D3) |
+| C16 | all pages | footer "© 2026. Salud Dental Group. All Rights Reserved. \| Powered By K Business Solutions Inc." | dental disclaimer, qualified copyright, "SEO & AI Powered by K Business Solutions Inc." (new tab, noopener noreferrer), 7 policy links + "Privacy settings" | Brief §15 | Yes (footer bottom) | Low | Authorised; text pending (P8) |
+| C17 | new URLs | — | /hipaa-notice-of-privacy-practices/, /accessibility-policy/, /notice-of-non-discrimination/, /medical-disclaimer/, /terms-of-use/, /sitemap/ (Privacy Policy page template; `noindex, follow` until approved) | Brief §14 | New pages | Low | Pending (P1–P7) |
+| C18 | /privacy-policy/ | 2021 text | same text + "Additional Privacy Information" section before "How to reach us" | Brief §14 | Yes | Low | Pending (P6) |
+| C19 | unknown URLs | Next.js default 404 page (Phase B gap) | original WordPress "No Results Found" template, HTTP 404 | Parity | Matches original | Low | Developer |
+| C20 | headers | — | `Content-Security-Policy`, HSTS, nosniff, Referrer-Policy, X-Frame-Options, Permissions-Policy | Brief §18 | No | Low | Developer |
+| C21 | dependencies | postcss (bundled in Next 15) with known advisories | npm `overrides` → postcss 8.5.34; `npm audit`: 0 vulnerabilities | Brief §18 | No | Low | Developer |
+| C22 | blog | — | reusable `BlogPost` template with doctor profile + dental blog disclaimer (no posts exist yet) | Brief §16 | No (unused) | Low | Profile facts pending (A4) |
+
+Not changed (owned by SEO team or requires approval): titles, meta descriptions, canonicals, robots of existing
+pages, headings, schema, internal content links, existing alt text, brand colours (contrast D1).

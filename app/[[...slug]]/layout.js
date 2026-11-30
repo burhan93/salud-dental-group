@@ -12,7 +12,7 @@ export default async function RootLayout({ children, params }) {
   const page = getPageByPath(path) || getSpecial('404');
   return (
     <html lang="en-US" suppressHydrationWarning>
-      <Head page={page} />
+      <Head page={page} path={path} />
       <Body page={page} path={path}>{children}</Body>
     </html>
   );

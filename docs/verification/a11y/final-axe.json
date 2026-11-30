@@ -1,7 +1,7 @@
 {
  "tool": "axe-core 4.14.1 via Playwright Chromium",
  "viewport": "1366x900",
- "date": "2026-11-30T10:24:49.463Z",
+ "date": "2026-11-30T10:31:33.613Z",
  "base": "http://localhost:3100",
  "results": {
   "/": {
@@ -1905,7 +1905,7 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 15,
+     "nodes": 11,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
@@ -13159,16 +13159,14 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 12,
+     "nodes": 6,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span",
-      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small",
-      "p:nth-child(18) > a[rel=\"noopener noreferrer\"][target=\"_blank\"]",
-      "span:nth-child(2) > a[href=\"tel:+1-505-833-1550\"]"
+      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small"
      ]
     }
    ],
@@ -13332,16 +13330,14 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 10,
+     "nodes": 6,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span",
-      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small",
-      "span:nth-child(2) > a[href=\"tel:+1-505-833-1550\"]",
-      "span:nth-child(3) > a[href=\"tel:+1-505-456-4848\"]"
+      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small"
      ]
     }
    ],
@@ -13504,16 +13500,14 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 14,
+     "nodes": 6,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span",
-      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small",
-      "p:nth-child(7) > a[href=\"tel:+1-505-833-1550\"]",
-      "p[lang=\"es\"] > a[href=\"tel:+1-505-833-1550\"]"
+      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small"
      ]
     }
    ],
@@ -13674,16 +13668,14 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 10,
+     "nodes": 6,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span",
-      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small",
-      "span:nth-child(2) > a[href=\"tel:+1-505-833-1550\"]",
-      "span:nth-child(3) > a[href=\"tel:+1-505-456-4848\"]"
+      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small"
      ]
     }
    ],
@@ -13841,16 +13833,14 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 13,
+     "nodes": 6,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-456-4848\"] > span > small",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span",
-      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small",
-      "p:nth-child(6) > a[href$=\"medical-disclaimer/\"]",
-      "p:nth-child(16) > a[href$=\"privacy-policy/\"]"
+      ".kbs-btn.kbs_tag_phone[href=\"tel:+1-575-448-4848\"] > span > small"
      ]
     }
    ],
@@ -14017,16 +14007,14 @@
       "wcag2aa",
       "wcag143"
      ],
-     "nodes": 69,
+     "nodes": 6,
      "targets": [
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span",
       ".kbs-btn.kbs_tag_phone[href=\"tel:+1-505-833-1550\"] > span > small",
       "a[href=\"tel:+1-505-456-4848\"] > span",
       "a[href=\"tel:+1-505-456-4848\"] > span > small",
       "a[href=\"tel:+1-575-448-4848\"] > span",
-      "a[href=\"tel:+1-575-448-4848\"] > span > small",
-      "section[aria-labelledby=\"sitemap-main-pages\"] > ul > li:nth-child(1) > a[href=\"/\"]",
-      "section[aria-labelledby=\"sitemap-main-pages\"] > ul > li:nth-child(2) > a[href$=\"about-us/\"]"
+      "a[href=\"tel:+1-575-448-4848\"] > span > small"
      ]
     }
    ],

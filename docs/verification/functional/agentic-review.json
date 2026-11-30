@@ -1,0 +1,22 @@
+{
+ "base": "http://localhost:3100",
+ "date": "2026-11-30T11:04:14.615Z",
+ "score": "3/3",
+ "results": [
+  {
+   "name": "1. navigate to a service via named menu links",
+   "pass": true,
+   "detail": "Dental Implants"
+  },
+  {
+   "name": "2. find Albuquerque address and phone in <main>",
+   "pass": true,
+   "detail": "tel:+1-505-833-1550"
+  },
+  {
+   "name": "3. complete appointment form by labels and submit",
+   "pass": true,
+   "detail": "http://localhost:3100/thank-you/"
+  }
+ ]
+}

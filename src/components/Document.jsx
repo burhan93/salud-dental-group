@@ -10,6 +10,20 @@ import A11yToolbarMarkup, { SkipLinkMarkup } from './generated/A11yToolbarMarkup
 import SiteScripts from './SiteScripts';
 import Tracking from './Tracking';
 import ConsentBar from './ConsentBar';
+import LCP from '../../content/lcp-preload.json';
+
+// Phase C performance: preload the first section's background image (the LCP element
+// on most pages) with Divi's breakpoints, so it is discovered before the CSS is parsed.
+function HeroPreload({ path }) {
+  const p = LCP[path];
+  if (!p) return null;
+  const q = [
+    [p.desktop, '(min-width: 981px)'],
+    [p.tablet, '(min-width: 768px) and (max-width: 980px)'],
+    [p.phone, '(max-width: 767px)'],
+  ].filter(([u]) => u);
+  return q.map(([u, media]) => <link key={media} rel="preload" as="image" href={u} media={media} fetchPriority="high" />);
+}
 
 function MetaTags({ meta }) {
   return meta.map((m, i) => {
@@ -19,7 +33,7 @@ function MetaTags({ meta }) {
   });
 }
 
-export function Head({ page }) {
+export function Head({ page, path }) {
   const canonical = page.links.find((l) => l.rel === 'canonical');
   const icons = page.links.filter((l) => l.rel !== 'canonical');
   const metaBeforeLd = page.meta.filter((m) => !['google-site-verification', 'theme-color', 'msapplication-navbutton-color', 'apple-mobile-web-app-status-bar-style', 'msapplication-TileImage'].includes(m.name));
@@ -34,6 +48,7 @@ export function Head({ page }) {
       <MetaTags meta={metaBeforeLd.filter((m) => m.name !== 'robots' && m.name !== 'description')} />
       {yoast ? <JsonLd json={yoast} className="yoast-schema-graph" /> : null}
       <MetaTags meta={metaAfterLd} />
+      <HeroPreload path={path || page.path} />
       <link rel="stylesheet" href={cssHref(page.cssKey)} />
       <link rel="stylesheet" href="/assets/css/additions.css?v=2" />
       <Tracking.Head />

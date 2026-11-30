@@ -1,0 +1,11 @@
+page,device,runs,performance,accessibility,best_practices,seo,seo_excluding_preview_noindex,LCP_ms,CLS,TBT_ms,FCP_ms
+/,desktop,3,98.0,97.0,100,69.0,100,1069,0.006,0,735
+/,mobile,3,93.0,97.0,96.0,69.0,100,2785,0.032,126,1508
+/contact-us/,desktop,3,99.0,96.0,100,61.0,89,768,0.008,0,659
+/contact-us/,mobile,3,82.0,96.0,100,61.0,89,3843,0.01,88,3167
+/location/albuquerque-nm/,desktop,3,98.0,95.0,100,54.0,78,954,0.004,0,729
+/location/albuquerque-nm/,mobile,3,76.0,95.0,100,54.0,78,4216,0.023,147,3315
+/privacy-policy/,desktop,3,99.0,96.0,100,54.0,78,778,0.008,0,653
+/privacy-policy/,mobile,3,83.0,97.0,100,54.0,78,3699,0.031,0,3161
+/services/dental-crowns/,desktop,3,99.0,96.0,100,69.0,100,870,0.046,0,689
+/services/dental-crowns/,mobile,3,82.0,96.0,100,69.0,100,4057,0.039,0,2857

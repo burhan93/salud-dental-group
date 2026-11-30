@@ -1,0 +1,23 @@
+# Privacy and policy applicability — Salud Dental Group (checked 2026-11-30)
+
+Business locations (verified on the website): three dental offices, all in **New Mexico**
+(Albuquerque, Bernalillo, Chaparral). Industry: dental (HIPAA covered health care provider — **NEEDS CONFIRMATION**
+that the practice transmits health information electronically, e.g. insurance claims; almost certain because the
+site advertises insurance billing).
+
+This is a developer applicability screen, not legal advice. Every item below is pending client confirmation
+and legal review before cutover.
+
+| Law / standard | Applies? | Basis / source | Action taken |
+|---|---|---|---|
+| HIPAA Privacy Rule — Notice of Privacy Practices (45 CFR 164.520) | Very likely (covered provider) | HHS model notices page, https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/model-notices-privacy-practices/index.html (updated model notices published Feb 2026 for the Part 2 changes; reproductive-health NPP provisions were vacated by a federal court) | Draft NPP at `/hipaa-notice-of-privacy-practices/` based on the HHS provider model. No existing practice NPP was found on the website. If the practice has its own NPP, it replaces the draft word for word. Not a Part 2 (substance-use disorder) program — **NEEDS CONFIRMATION**. |
+| ACA Section 1557 (45 CFR part 92) — notice of nondiscrimination and language-assistance taglines | Applies only if the practice receives federal financial assistance (e.g. Medicaid/CHIP, Medicare Advantage payments) — **NEEDS CONFIRMATION** | 45 CFR 92.10–92.11; HHS OCR guidance https://www.hhs.gov/civil-rights/for-individuals/section-1557/fs-limited-english-proficiency/index.html | Draft notice at `/notice-of-non-discrimination/` with English + Spanish tagline. **The notice of availability must be provided in the top 15 non-English languages of New Mexico** (OCR state list). The official NM list and OCR translations could not be retrieved and verified from this environment → APPROVALS A6. A Section 1557 coordinator/grievance procedure is required for entities with 15+ employees — **NEEDS CONFIRMATION**. |
+| ADA Title III / WCAG 2.2 AA (target) | Yes (public accommodation) | DOJ web accessibility guidance; WCAG 2.2 | Accessibility statement at `/accessibility-policy/`; Phase C fixes; remaining contrast items listed in APPROVALS. No compliance claim made. |
+| New Mexico comprehensive consumer data privacy law | **No enacted law verified.** 2026 session bills (HB 214 "Consumer Information and Data Protection Act", SB 53 "Community and Health Information Safety and Privacy Act", SB 192 data brokers) were found on nmlegis.gov but their final status could not be confirmed | https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0214.HTML ; https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0053.HTML | Universal disclosures only; legal reviewer to confirm whether HB 214 / SB 53 passed and their effective dates — APPROVALS A8. |
+| New Mexico Data Breach Notification Act (NMSA 57-12C) | Yes (applies to businesses holding NM residents' personal information) | NMSA 1978 §57-12C | No website text required; "reasonable safeguards" wording used (no absolute security claims). |
+| CalOPPA (Cal. Bus. & Prof. Code §§22575–22579) | Universal-standard disclosures added regardless of applicability | https://oag.ca.gov/privacy/facts/online-privacy/privacy-policy | Privacy Policy additions: categories collected, third parties, purposes, review/change process, how changes are communicated, effective date, DNT behaviour (honest: not honoured), cross-site tracking statement, GPC handling. |
+| CCPA/CPRA | Unlikely (thresholds: >$25M revenue (adjusted), or buying/selling/sharing PI of 100k+ CA consumers, or 50%+ revenue from selling/sharing) — **NEEDS CONFIRMATION** of revenue; PHI under HIPAA is exempt | https://oag.ca.gov/privacy/ccpa | No CA-specific rights or "Your Privacy Choices" link added. "Do we sell/share personal information" statement **not made** until verified — APPROVALS A9. |
+| Texas TDPSA / Washington MHMDA / Nevada SB 370 | No (no locations or targeting in those states) | — | Not applied. |
+| TCPA / CTIA (text messages) | Yes — forms collect SMS consent | Existing consent text on the forms (kept) | Privacy Policy: consent, frequency varies, rates may apply, STOP/HELP. SMS provider **NEEDS CONFIRMATION**. |
+| COPPA | Site not directed to children under 13 | — | Children's privacy statement added. |
+| Google Consent Mode v2 / GPC | Implemented (best practice; required by the brief) | — | Defaults denied, Deny = no tags, GPC = Deny, tested (`docs/verification/functional/consent.json`). |

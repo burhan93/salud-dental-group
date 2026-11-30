@@ -9,7 +9,7 @@ page,baseline_violation_nodes,candidate_violation_nodes,new_or_increased_violati
 /location/bernalillo/,14,7,,,PASS
 /location/chaparral/,14,7,,,PASS
 /patient-information/,16,11,,,PASS
-/privacy-policy/,16,15,color-contrast(serious):11->15,,REGRESSION
+/privacy-policy/,16,11,,,PASS
 /services/,11,6,,,PASS
 /services/childrens-dentistry/,48,11,,,PASS
 /services/clear-aligners/,37,10,,,PASS

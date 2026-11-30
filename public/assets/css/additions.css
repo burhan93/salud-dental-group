@@ -30,3 +30,7 @@ body.pojo-a11y-text-spacing p{margin-bottom:2em!important}
 .sdg-toggle-btn:focus-visible{outline:3px solid #1b75bc;outline-offset:2px}
 /* Links inside NEW policy text: existing body-text colour + underline (WCAG AA contrast) */
 .sdg-policy a,.sdg-policy a:visited{color:inherit!important;text-decoration:underline}
+/* Blog post profile + disclaimer (for future posts) */
+.sdg-blog-profile{display:flex;gap:16px;align-items:flex-start;border-top:1px solid #e5e5e5;margin-top:30px;padding-top:20px}
+.sdg-blog-profile img{border-radius:50%;flex:0 0 96px}
+.sdg-blog-disclaimer{font-size:14px;font-style:italic;margin-top:16px}

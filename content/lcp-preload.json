@@ -1,0 +1,332 @@
+{
+ "/": {
+  "desktop": "/wp-content/uploads/bg-hero-section.webp",
+  "tablet": "/wp-content/uploads/bg-hero-section.webp",
+  "phone": "/wp-content/uploads/bg-hero-mobile-section.webp"
+ },
+ "/about-us/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/blog/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/contact-us/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/dental-insurance/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/location/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/location/albuquerque-nm/": {
+  "desktop": "/wp-content/uploads/bg-hero-section.webp",
+  "tablet": "/wp-content/uploads/bg-hero-section.webp",
+  "phone": "/wp-content/uploads/bg-hero-mobile-section.webp"
+ },
+ "/location/bernalillo/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/location/chaparral/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/patient-information/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/privacy-policy/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/services/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/services/childrens-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/clear-aligners/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/clear-braces/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/cosmetic-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/custom-night-guards/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-bonding/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-bridges/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-checkup/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-cleaning-and-examinations/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-crowns/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-fillings/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-implant-restoration/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-implant-surgery/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-implants/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-inlays-and-onlays/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-restorations/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-sealants/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dental-veneers-and-dental-laminates/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/denture-relining/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/dentures-and-partial-dentures/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/early-orthodontic-treatment/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/emergency-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/family-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/full-mouth-reconstruction/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/general-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/gum-contouring/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/gum-disease-treatment/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/immediate-dentures/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/implant-supported-dentures/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/invisalign/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/laser-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/mouth-guards/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/oral-cancer-screening/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/oral-surgery/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/preventative-dental-care/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/restorative-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/root-canal-treatment/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/root-scaling-and-planing/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/same-day-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/sedation-dentistry/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/smile-makeover/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/snap-on-smile/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/teeth-whitening/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/tooth-extraction/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/services/wisdom-teeth-removal/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ },
+ "/special-offers/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/thank-you/": {
+  "desktop": "/wp-content/uploads/bg-content-section.webp",
+  "tablet": "/wp-content/uploads/bg-content-section.webp",
+  "phone": "/wp-content/uploads/bg-content-section.webp"
+ },
+ "/hipaa-notice-of-privacy-practices/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/accessibility-policy/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/notice-of-non-discrimination/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/medical-disclaimer/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/terms-of-use/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/sitemap/": {
+  "desktop": "/wp-content/uploads/bg-content-box.webp",
+  "tablet": "/wp-content/uploads/bg-content-box.webp",
+  "phone": "/wp-content/uploads/bg-content-box.webp"
+ },
+ "/this-does-not-exist/": {
+  "desktop": null,
+  "tablet": null,
+  "phone": null
+ }
+}

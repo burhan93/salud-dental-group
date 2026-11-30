@@ -1,0 +1,11 @@
+page,device,runs,performance,accessibility,best-practices,seo,LCP_ms,CLS,TBT_ms
+/contact-us/,desktop,1,n/a,n/a,n/a,n/a,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y
+/contact-us/,mobile,1,42,90,79,92,6357.866,0.001,2482.5
+/,desktop,1,n/a,n/a,n/a,n/a,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y
+/location/albuquerque-nm/,desktop,1,n/a,n/a,n/a,n/a,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y
+/location/albuquerque-nm/,mobile,1,50,88,79,85,3934.068,0,2584.5
+/,mobile,1,52,90,75,100,3873.795,0,2279
+/privacy-policy/,desktop,1,n/a,n/a,n/a,n/a,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y
+/privacy-policy/,mobile,1,65,92,79,85,2458.239,0,2129.5
+/services/dental-crowns/,desktop,1,n/a,n/a,n/a,n/a,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y,error: Chrome prevented page load with an interstitial. Make sure y
+/services/dental-crowns/,mobile,1,60,92,79,100,2614.912,0.004,2470.0
