@@ -8,6 +8,7 @@ const MSG = {
   required: 'Please fill out this field.',
   email: 'Please enter an email address.',
   acceptance: 'Please accept the Privacy Policy and Terms of Use to continue.',
+  sms: 'Please agree to receive text messages to continue.',
   validation: 'One or more fields have an error. Please check and try again.',
   failed: 'There was an error trying to send your message. Please try again later.',
   spam: 'There was an error trying to send your message. Please try again later.',
@@ -206,10 +207,13 @@ function validate(form) {
     if (ctl.classList.contains('wpcf7-validates-as-required') && !v) errors.push([wrap, ctl, MSG.required]);
     else if (ctl.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) errors.push([wrap, ctl, MSG.email]);
   });
-  // Required privacy/terms consent (owner request). The SMS opt-in stays optional.
-  $$('.sdg-required-consent', form).forEach((c) => {
+  // Required consents (owner request): SMS text-message consent and privacy/terms consent.
+  $$('.wpcf7-acceptance', form).forEach((c) => {
     const box = c.querySelector('input[type=checkbox]');
-    if (box && !box.checked) errors.push([c.closest('.wpcf7-form-control-wrap'), box, MSG.acceptance]);
+    if (box && !box.checked) {
+      const msg = c.classList.contains('sdg-required-consent') ? MSG.acceptance : MSG.sms;
+      errors.push([c.closest('.wpcf7-form-control-wrap'), box, msg]);
+    }
   });
   return errors;
 }
@@ -259,12 +263,12 @@ function initForm(form) {
     sp.className = 'wpcf7-spinner';
     submit.insertAdjacentElement('afterend', sp);
   }
-  // Owner request: the privacy/terms consent is mandatory and validated on submit with a
-  // visible message (instead of silently disabling the button). The SMS opt-in checkbox is
-  // optional because its own text says consent is not a condition of purchase.
-  $$('.sdg-required-consent input[type=checkbox]', form).forEach((c) => c.addEventListener('change', () => {
-    if (c.checked) clearErrors(form);
-  }));
+  // Owner request: both consent checkboxes (SMS text messages, privacy/terms) are mandatory
+  // and validated on submit with a visible message (instead of silently disabling the button).
+  $$('.wpcf7-acceptance input[type=checkbox]', form).forEach((c) => {
+    c.setAttribute('aria-required', 'true');
+    c.addEventListener('change', () => { if (c.checked) clearErrors(form); });
+  });
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();

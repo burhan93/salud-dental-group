@@ -50,3 +50,5 @@ Regression after these changes: functional 21/21, keyboard 10/10, consent 13/13,
 (80 remaining SEO-owned heading messages), axe 0 new violations / 0 lost features (2,472 → 605 nodes). SEO: titles,
 descriptions, canonicals, robots, schema and headings unchanged; main-content text changes on 48 pages are the
 added consent sentence (form pages) and the text specials.
+
+| V9 | all appointment forms | SMS text-message consent checkbox made **required** (owner request): red asterisk, browser validation message "Please agree to receive text messages to continue.", server-side check | Legal flag: contradicts the checkbox's own "Consent is not a condition of purchase" wording; see APPROVALS P10 |

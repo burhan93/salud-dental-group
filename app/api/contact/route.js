@@ -59,7 +59,10 @@ export async function POST(request) {
   if (clean.phonenum && clean.phonenum.replace(/\D/g, '').length < 10) {
     invalid.push({ field: 'phonenum', message: 'Please fill out this field.' });
   }
-  // Owner request: privacy/terms consent is mandatory on every form (SMS opt-in stays optional).
+  // Owner request: SMS consent and privacy/terms consent are both mandatory on every form.
+  if (data.consent !== '1') {
+    invalid.push({ field: 'consent', message: 'Please agree to receive text messages to continue.' });
+  }
   if (data.privacy_consent !== '1') {
     invalid.push({ field: 'privacy_consent', message: 'Please accept the Privacy Policy and Terms of Use to continue.' });
   }

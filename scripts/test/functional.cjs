@@ -127,10 +127,11 @@ async function check(name, fn) {
       return { pass: d1 && !d2, detail: `${d1}/${d2}` };
     });
   } else {
-    await check('form: required privacy consent shown; SMS opt-in optional; submit enabled', async () => {
+    await check('form: required privacy + SMS consents shown; submit enabled', async () => {
       const enabled = await form.locator('input[type=submit]').isEnabled();
       const req = await form.locator('input[name=privacy_consent]').count();
-      return { pass: enabled && req === 1, detail: `enabled=${enabled}` };
+      const sms = await form.locator('input[name=consent]').count();
+      return { pass: enabled && req === 1 && sms === 1, detail: `enabled=${enabled}` };
     });
   }
   await check('form: empty submit shows "Please fill out this field." for the 5 required fields', async () => {
@@ -139,7 +140,9 @@ async function check(name, fn) {
     const tips = await form.locator('.wpcf7-not-valid-tip').allInnerTexts();
     const fill = tips.filter((t) => t === 'Please fill out this field.').length;
     const consentTip = tips.filter((t) => /Privacy Policy/.test(t)).length;
-    return { pass: fill === 5 && consentTip === (hasPrivacyConsent ? 1 : 0), detail: `${fill} field tips, ${consentTip} consent tip` };
+    const smsTip = tips.filter((t) => /text messages/.test(t)).length;
+    const ok = hasPrivacyConsent ? consentTip === 1 && smsTip === 1 : consentTip === 0;
+    return { pass: fill === 5 && ok, detail: `${fill} field tips, ${consentTip} privacy tip, ${smsTip} SMS tip` };
   });
   await check('form: phone mask formats (999) 999-9999', async () => {
     await form.locator('input.contact').focus();
@@ -171,7 +174,10 @@ async function check(name, fn) {
       await form.locator('input[name=fullname]').fill('Test Sandbox');
       await form.locator('input[name=emailaddress]').fill('sandbox@example.com');
       await form.locator('select[name=hearabout]').selectOption('Google');
-      if (hasPrivacyConsent) await form.locator('input[name=privacy_consent]').check();
+      if (hasPrivacyConsent) {
+        await form.locator('input[name=privacy_consent]').check();
+        await form.locator('input[name=consent]').check();
+      }
       await Promise.all([page.waitForURL(/thank-you/, { timeout: 15000 }), form.locator('input[type=submit]').click()]);
       return { pass: page.url().endsWith('/thank-you/'), detail: page.url() };
     });

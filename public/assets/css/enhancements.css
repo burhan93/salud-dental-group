@@ -96,3 +96,5 @@ body.pojo-a11y-reduced-motion .sdg-reveal{opacity:1!important;transform:none!imp
 .wpcf7-form .acceptance .wpcf7-list-item-label{line-height:1.55!important}
 .sdg-special .sdg-special-tag{display:inline-flex!important;align-items:center;line-height:1.4!important;padding:5px 12px!important;margin:0 0 12px!important}
 .sdg-special .sdg-special-price{padding:0!important}
+/* SMS consent is required too (owner request): same red asterisk as other required fields */
+.wpcf7-acceptance:not(.sdg-required-consent) .wpcf7-list-item-label::after{content:" *";color:#dc3232}
