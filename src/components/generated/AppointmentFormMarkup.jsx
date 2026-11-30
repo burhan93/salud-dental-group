@@ -294,24 +294,6 @@ export default function AppointmentFormMarkup({ instance = 1, path = '/', omitId
           {" "}
           <div className="et_pb_column et_pb_column_1_2 kbs-form-block acceptance">
             {" "}
-            <p>
-              <span className="wpcf7-form-control-wrap" data-name="consent">
-                <span className="wpcf7-form-control wpcf7-acceptance">
-                  <span className="wpcf7-list-item">
-                    <label>
-                      <input aria-invalid="false" name="consent" type="checkbox" defaultValue="1" />
-                      <span className="wpcf7-list-item-label">
-                        {"By submitting this form and signing up for texts, you consent to receive text messages (e.g. promos, reminders) from Salud Dental Group at the number provided, including messages sent by autodialer. Consent is not a condition of purchase. Msg & data rates may apply. Msg frequency varies. Unsubscribe at any time by replying STOP or clicking the unsubscribe link (where available). Reply HELP for help. "}
-                        <a href="/privacy-policy/">
-                          {"Privacy Policy"}
-                        </a>
-                      </span>
-                    </label>
-                  </span>
-                </span>
-              </span>
-              {" "}
-            </p>
             {" "}
             {consent}
             <div className="kbs-submit-row">

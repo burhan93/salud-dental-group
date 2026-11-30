@@ -166,6 +166,10 @@ def main():
 
     # Appointment form (CF7 #3206): parameterise instance number, action path and duplicate-id behaviour
     fsoup = BeautifulSoup(form_html, "html5lib")
+    # Owner request: remove the SMS text-message consent checkbox and its text
+    sms = fsoup.select_one('[data-name="consent"]')
+    if sms:
+        sms.find_parent("p").decompose()
     fjsx = "".join(conv(c, 2) for c in fsoup.body.children)
     fjsx = strip_host(fjsx)
     fjsx = fjsx.replace('id="wpcf7-f3206-o1"', "id={`wpcf7-f3206-o${instance}`}")

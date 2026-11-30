@@ -18,7 +18,7 @@
 /* 3. Footer disclaimer in sentence case */
 .sdg-footer-compliance,.sdg-footer-compliance p,.sdg-footer-compliance a{text-transform:none!important;letter-spacing:normal!important}
 .sdg-footer-compliance p{font-size:12.5px;line-height:1.65;color:#555}
-.sdg-footer-compliance{max-width:1080px;margin:0 auto}
+.sdg-footer-compliance{max-width:1600px!important;width:100%;margin:0 auto}
 
 /* 4. Shiny buttons: a light sheen sweeps across on hover, slight lift */
 .et_pb_button,.kbs-btn,.dnxte-coverflow-button,.wpcf7-submit,.sdg-special-btn{transition:transform .25s var(--sdg-ease),box-shadow .25s var(--sdg-ease)!important}
@@ -96,5 +96,45 @@ body.pojo-a11y-reduced-motion .sdg-reveal{opacity:1!important;transform:none!imp
 .wpcf7-form .acceptance .wpcf7-list-item-label{line-height:1.55!important}
 .sdg-special .sdg-special-tag{display:inline-flex!important;align-items:center;line-height:1.4!important;padding:5px 12px!important;margin:0 0 12px!important}
 .sdg-special .sdg-special-price{padding:0!important}
-/* SMS consent is required too (owner request): same red asterisk as other required fields */
-.wpcf7-acceptance:not(.sdg-required-consent) .wpcf7-list-item-label::after{content:" *";color:#dc3232}
+
+/* ---- Round 2 (owner request) ---- */
+/* Footer credit: prominent line */
+.sdg-footer-compliance .sdg-footer-credit{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;margin:14px auto 12px!important;padding:12px 22px!important;max-width:max-content;background:linear-gradient(135deg,#f3f8fc,#eef7e3);border:1px solid #d6e6f3;border-radius:999px;font-size:15px!important;color:var(--sdg-ink)!important}
+.sdg-footer-compliance .sdg-footer-credit-label{font-weight:600;letter-spacing:.3px}
+.sdg-footer-compliance .sdg-footer-credit a{font-weight:800;font-size:16px;color:var(--sdg-blue)!important;text-decoration:none;background-image:linear-gradient(var(--sdg-green),var(--sdg-green));background-size:100% 2px;background-repeat:no-repeat;background-position:0 100%;padding-bottom:1px;transition:color .2s}
+.sdg-footer-compliance .sdg-footer-credit a:hover,.sdg-footer-compliance .sdg-footer-credit a:focus-visible{color:var(--sdg-green-dark)!important}
+
+/* Popup above the sticky header */
+#kbs-appointment-form.kbs-popup-box{z-index:100500!important}
+
+/* Services mega menu (desktop) */
+@media (min-width:981px){
+  #kbs-main-menu .et_pb_menu__wrap,#kbs-main-menu .et_pb_menu__menu,#kbs-main-menu .et-menu-nav,#menu-main-menu{position:static!important}
+  #menu-main-menu>li.menu-item-320{position:static!important}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.05fr);gap:6px 18px;left:50%!important;right:auto!important;top:100%!important;width:min(1240px,94vw)!important;padding:22px 24px 24px!important;border-radius:0 0 16px 16px!important;transform:translate(-50%,8px)!important}
+  #menu-main-menu>li.menu-item-320:hover>ul.sub-menu,#menu-main-menu>li.menu-item-320.et-show-dropdown>ul.sub-menu,#menu-main-menu>li.menu-item-320.sdg-focus-open>ul.sub-menu{transform:translate(-50%,0)!important}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li{width:auto!important;align-self:start}
+  /* group headings */
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li.menu-item-has-children>a{font-weight:700!important;font-size:13px!important;letter-spacing:1px!important;text-transform:uppercase!important;color:var(--sdg-blue)!important;padding:8px 12px 10px!important;margin-bottom:4px;border-bottom:2px solid #e6eef5;border-radius:0!important;background:none!important}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li.menu-item-has-children>a:hover{color:var(--sdg-green-dark)!important;padding-left:12px!important}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li.menu-item-has-children>a::after{display:none!important}
+  /* nested lists always visible inside the mega panel */
+  #menu-main-menu>li.menu-item-320 ul ul.sub-menu{position:static!important;display:block!important;opacity:1!important;visibility:inherit!important;transform:none!important;box-shadow:none!important;border:0!important;width:auto!important;padding:0!important;left:auto!important;top:auto!important;background:none!important;border-radius:0!important;animation:none!important}
+  #menu-main-menu>li.menu-item-320 ul ul.sub-menu li a{font-size:14px!important;padding:8px 12px!important}
+  /* Emergency Dentistry as a callout */
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li:not(.menu-item-has-children){align-self:stretch}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li:not(.menu-item-has-children)>a{height:100%;display:flex!important;flex-direction:column;justify-content:flex-end;min-height:150px;padding:18px!important;border-radius:12px!important;background:linear-gradient(150deg,var(--sdg-blue),var(--sdg-blue-dark))!important;color:#fff!important;font-weight:700!important;font-size:16px!important}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li:not(.menu-item-has-children)>a::before{content:"Dental emergency care";display:block;font-weight:400;font-size:13px;opacity:.85;margin-bottom:6px}
+  #menu-main-menu>li.menu-item-320>ul.sub-menu>li:not(.menu-item-has-children)>a:hover{background:linear-gradient(150deg,var(--sdg-blue-dark),#0f4a78)!important;color:#fff!important;padding-left:18px!important}
+}
+
+/* Specials with photo + taller, full-width button */
+.sdg-special{align-items:stretch}
+.sdg-special-body{flex:1 1 58%;display:flex;flex-direction:column}
+.sdg-special-text{flex:1 0 auto}
+.sdg-special .sdg-special-btn{display:flex!important;align-items:center;justify-content:center;min-height:54px;width:100%;padding:14px 22px!important;font-size:15px!important;border-radius:10px!important;box-sizing:border-box}
+.sdg-special-media{flex:0 0 40%;position:relative;overflow:hidden;min-height:260px}
+.sdg-special-media img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;transition:transform .6s var(--sdg-ease)}
+.sdg-special:hover .sdg-special-media img{transform:scale(1.05)}
+@media (max-width:767px){.sdg-special{flex-wrap:wrap}.sdg-special::before{flex-basis:100%;height:6px}.sdg-special-media{flex:1 1 100%;order:-1;min-height:220px}.sdg-special-body{flex:1 1 100%}}
+.sdg-special .sdg-special-tag{align-self:flex-start}

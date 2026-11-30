@@ -19,7 +19,10 @@ export default function FooterCompliance() {
       <p>Prices shown are self-pay starting prices. Your exact cost depends on what you need and is confirmed in a written estimate after an exam, before any treatment begins. Insurance coverage and benefits vary by plan and are checked before your visit.</p>
       <p>If you have a medical emergency — such as spreading facial swelling, trouble breathing or swallowing, or bleeding that won&apos;t stop — call 911 or go to the nearest emergency room.</p>
       <p>© {year} Salud Dental Group. All rights reserved where applicable. Third-party materials remain the property of their respective owners. Use of copyrighted materials is subject to applicable laws and licensing terms.</p>
-      <p>SEO &amp; AI Powered by <a href="https://www.kbizzsolutions.com/" target="_blank" rel="noopener noreferrer">K Business Solutions Inc.</a></p>
+      <p className="sdg-footer-credit">
+        <span className="sdg-footer-credit-label">SEO &amp; AI Powered by</span>{' '}
+        <a href="https://www.kbizzsolutions.com/" target="_blank" rel="noopener noreferrer">K Business Solutions Inc.</a>
+      </p>
       <p className="sdg-footer-links">
         {LINKS.map(([href, label]) => (
           <span key={href}><a href={href}>{label}</a>{' | '}</span>

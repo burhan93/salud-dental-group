@@ -51,7 +51,7 @@ export function Head({ page, path }) {
       <HeroPreload path={path || page.path} />
       <link rel="stylesheet" href={cssHref(page.cssKey)} />
       <link rel="stylesheet" href="/assets/css/additions.css?v=2" />
-      <link rel="stylesheet" href="/assets/css/enhancements.css?v=5" />
+      <link rel="stylesheet" href="/assets/css/enhancements.css?v=8" />
       <Tracking.Head />
       {customLd.map((j, i) => <JsonLd key={i} json={j} />)}
       {icons.map((l, i) => <link key={i} rel={l.rel} href={l.href.replace('https://www.saluddentalgroupnm.com/', '/')} sizes={l.sizes} />)}

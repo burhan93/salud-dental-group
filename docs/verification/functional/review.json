@@ -1,6 +1,6 @@
 {
  "base": "http://localhost:3100",
- "date": "2026-11-30T14:17:03.669Z",
+ "date": "2026-11-30T14:35:38.850Z",
  "results": [
   {
    "name": "desktop dropdown opens on hover (et-show-dropdown)",
@@ -63,14 +63,14 @@
    "detail": "et_pb_scroll_top et-pb-icon et-visible"
   },
   {
-   "name": "form: required privacy + SMS consents shown; submit enabled",
+   "name": "form: required privacy consent shown; SMS checkbox removed; submit enabled",
    "pass": true,
-   "detail": "enabled=true"
+   "detail": "enabled=true, sms checkbox removed=true"
   },
   {
    "name": "form: empty submit shows \"Please fill out this field.\" for the 5 required fields",
    "pass": true,
-   "detail": "5 field tips, 1 privacy tip, 1 SMS tip"
+   "detail": "5 field tips, 1 privacy tip, 0 SMS tip"
   },
   {
    "name": "form: phone mask formats (999) 999-9999",

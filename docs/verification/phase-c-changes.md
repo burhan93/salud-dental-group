@@ -52,3 +52,8 @@ descriptions, canonicals, robots, schema and headings unchanged; main-content te
 added consent sentence (form pages) and the text specials.
 
 | V9 | all appointment forms | SMS text-message consent checkbox made **required** (owner request): red asterisk, browser validation message "Please agree to receive text messages to continue.", server-side check | Legal flag: contradicts the checkbox's own "Consent is not a condition of purchase" wording; see APPROVALS P10 |
+| V10 | footer | Disclaimer container widened to 1600px; "SEO & AI Powered by K Business Solutions Inc." shown as a prominent pill (larger, bold, brand colours) | owner request |
+| V11 | header (desktop) | Services dropdown is now a mega menu: 4 grouped columns (General & Preventive, Cosmetic, Restorative, Additional Services) + Emergency Dentistry callout card; all links unchanged | owner request; nested lists inherit the panel's visibility so the closed panel never intercepts clicks |
+| V12 | specials | Text cards now include the photos cropped from the original promo images (`/assets/img/specials/`), full-width 54px button aligned to the card | owner request |
+| V13 | popup form | Popup z-index raised above the sticky header (was 9999 vs header 10010) | bug fix |
+| V14 | all forms | SMS text-message consent checkbox and its text removed (supersedes V9); server no longer expects it | owner request; APPROVALS P10 |

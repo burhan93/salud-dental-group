@@ -51,7 +51,6 @@ const rec = (name, pass, detail = '') => { results.push({ name, pass, detail });
     await form.getByLabel('Reason for Your Visit').selectOption({ label: 'Dental Exam' });
     await form.getByLabel('How did you hear about us?').selectOption({ label: 'Google' });
     await form.getByRole('checkbox', { name: /I agree to the Privacy Policy/ }).check();
-    await form.getByRole('checkbox', { name: /consent to receive text messages/ }).check();
     const btn = form.getByRole('button', { name: 'Request An Appointment' });
     if (flag === '--no-submit') { rec('3. complete appointment form by labels', await btn.isEnabled(), 'not submitted'); }
     else {

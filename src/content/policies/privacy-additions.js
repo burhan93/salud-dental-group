@@ -14,7 +14,7 @@ export const PRIVACY_ADDITIONS_HTML = `<div class="sdg-policy">
 <h3>How we use and share information</h3>
 <p>We use information to respond to appointment requests, provide and schedule care, communicate with you, run and improve our website, and meet legal requirements. We share information with service providers that help us operate (for example website hosting, form delivery and communication tools) and when required by law. Information from our website forms is not sent to advertising or analytics platforms.</p>
 <h3>Text messages</h3>
-<p>If you agree to receive text messages when you submit a form, we may send appointment reminders and other messages from ${'Salud Dental Group'}. Consent is not a condition of purchase. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.</p>
+<p>If you agree to receive text messages from ${'Salud Dental Group'} (for example appointment reminders), consent is not a condition of purchase, message frequency varies, and message and data rates may apply. Reply STOP to opt out or HELP for help.</p>
 <h3>Children&rsquo;s privacy</h3>
 <p>This website is not directed to children under 13, and we do not knowingly collect personal information online from children under 13. Parents and guardians can call our office to request appointments for children.</p>
 <h3>Keeping information safe</h3>
