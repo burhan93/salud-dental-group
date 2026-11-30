@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /old-site/
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.saluddentalgroupnm.com/sitemap_index.xml

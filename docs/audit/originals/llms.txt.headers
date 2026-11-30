@@ -1,0 +1,16 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 200 
+server: nginx
+date: Mon, 30 Nov 2026 09:16:04 GMT
+content-type: text/plain
+content-length: 5410
+last-modified: Mon, 23 Nov 2026 13:56:49 GMT
+vary: Accept-Encoding
+etag: "6b044621-1522"
+expires: Sat, 29 May 2027 09:16:04 GMT
+cache-control: max-age=15552000
+host-header: 8441280b0c35cbc1147f8ba998a563a7
+x-proxy-cache-info: DT:1
+accept-ranges: bytes
+

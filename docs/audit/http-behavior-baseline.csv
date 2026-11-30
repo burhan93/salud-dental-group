@@ -1,0 +1,35 @@
+request,status,location,classification,clone_requirement
+https://www.saluddentalgroupnm.com/about-us,301,https://www.saluddentalgroupnm.com/about-us/,trailing-slash normalisation (all pages),preserve 301 to slash
+https://www.saluddentalgroupnm.com/services/teeth-whitening,301,https://www.saluddentalgroupnm.com/services/teeth-whitening/,trailing-slash normalisation,preserve 301 to slash
+https://www.saluddentalgroupnm.com/thank-you,301,https://www.saluddentalgroupnm.com/thank-you/,trailing-slash normalisation,preserve 301 to slash
+https://www.saluddentalgroupnm.com/about/,301,https://www.saluddentalgroupnm.com/about-us/,historical redirect,preserve
+https://www.saluddentalgroupnm.com/patient_info_form/,301,https://www.saluddentalgroupnm.com/wp-content/uploads/patient_info_form.pdf,historical redirect,preserve
+https://www.saluddentalgroupnm.com/services/night-guards/,301,https://www.saluddentalgroupnm.com/services/custom-night-guards/,historical redirect,preserve
+https://www.saluddentalgroupnm.com/index.php,301,https://www.saluddentalgroupnm.com/,WordPress front controller,preserve
+https://www.saluddentalgroupnm.com/sitemap.xml,301,https://www.saluddentalgroupnm.com/sitemap_index.xml,Yoast sitemap alias,preserve
+https://www.saluddentalgroupnm.com/wp-sitemap.xml,301,https://www.saluddentalgroupnm.com/sitemap_index.xml,Yoast sitemap alias,preserve
+https://www.saluddentalgroupnm.com/layout_type/module/,301,https://www.saluddentalgroupnm.com/,Divi library taxonomy (listed in llms.txt),preserve (existing behaviour; SEO team may review)
+https://www.saluddentalgroupnm.com/layout_type/row/,301,https://www.saluddentalgroupnm.com/,Divi library taxonomy,preserve
+https://www.saluddentalgroupnm.com/module_width/regular/,301,https://www.saluddentalgroupnm.com/,Divi library taxonomy,preserve
+https://www.saluddentalgroupnm.com/scope/global/,301,https://www.saluddentalgroupnm.com/,Divi library taxonomy,preserve
+https://www.saluddentalgroupnm.com/scope/not_global/,301,https://www.saluddentalgroupnm.com/,Divi library taxonomy,preserve
+https://www.saluddentalgroupnm.com/favicon.ico,302,https://www.saluddentalgroupnm.com/wp-content/uploads/favicon.webp,favicon,preserve
+https://saluddentalgroupnm.com/,301,https://www.saluddentalgroupnm.com/,apex to www (DNS/host level),configure as Vercel domain redirect at cutover
+http://saluddentalgroupnm.com/about-us/,301,http://www.saluddentalgroupnm.com/about-us/,apex to www (then HTTPS),Vercel domain + automatic HTTPS at cutover
+https://www.saluddentalgroupnm.com/this-does-not-exist/,404,,genuine 404,preserve genuine 404
+https://www.saluddentalgroupnm.com/category/uncategorized/,404,,empty category,preserve 404
+https://www.saluddentalgroupnm.com/author/admin/,404,,author archive disabled,preserve 404
+https://www.saluddentalgroupnm.com/?s=dentist,200,,WordPress search results (noindex follow),reproduce search results page
+https://www.saluddentalgroupnm.com/?utm_source=test,200,,query string ignored,preserve 200
+https://www.saluddentalgroupnm.com/about-us/?ref=x,200,,query string ignored,preserve 200
+https://www.saluddentalgroupnm.com/blog/page/2/,200,,blog pagination (renders /blog/ canonical /blog/),preserve 200 + canonical /blog/
+https://www.saluddentalgroupnm.com/feed/,200,,RSS feed (0 posts),preserve
+https://www.saluddentalgroupnm.com/comments/feed/,200,,comments RSS feed,preserve
+https://www.saluddentalgroupnm.com/llms.txt,200,,Yoast-generated llms.txt,preserve
+https://www.saluddentalgroupnm.com/robots.txt,200,,robots,preserve content
+https://www.saluddentalgroupnm.com/sitemap_index.xml,200,,Yoast sitemap index,preserve
+https://www.saluddentalgroupnm.com/page-sitemap.xml,200,,Yoast page sitemap,preserve
+https://www.saluddentalgroupnm.com/old-site/,200,,separate legacy WordPress install (noindex nofollow; robots Disallow),NOT migrated - owner decision (see BLOCKERS)
+https://www.saluddentalgroupnm.com/wp-login.php,200,,WordPress admin login,intentionally removed (404) - WordPress leftover
+https://www.saluddentalgroupnm.com/wp-json/,200,,WordPress REST API,intentionally removed (404) - WordPress leftover
+https://www.saluddentalgroupnm.com/dentist-in-albuquerque-nm/,404 (was 200 noindex until ~09:00 UTC 2026-11-30),,page deleted at origin during audit,not migrated (no longer exists at origin)

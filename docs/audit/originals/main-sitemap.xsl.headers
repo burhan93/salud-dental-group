@@ -1,0 +1,13 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/2 404 
+server: nginx
+date: Mon, 30 Nov 2026 09:16:12 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding
+x-httpd: 1
+cache-control: max-age=0,no-store
+host-header: 6b7412fb82ca5edfd0917e3957f05d89
+x-proxy-cache: MISS
+x-proxy-cache-info: 0 NC:000000 UP:
+
