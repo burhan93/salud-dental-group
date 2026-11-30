@@ -1,0 +1,56 @@
+{
+ "base": "http://localhost:3100",
+ "date": "2026-11-30T10:28:31.150Z",
+ "results": [
+  {
+   "name": "first Tab reaches \"Skip to content\" (no positive tabindex)",
+   "pass": true,
+   "detail": "Skip to content"
+  },
+  {
+   "name": "skip link moves focus to <main id=\"main-content\">",
+   "pass": true,
+   "detail": "MAIN"
+  },
+  {
+   "name": "exactly one <main> landmark; nav landmarks uniquely labelled",
+   "pass": true,
+   "detail": "Main menu|About Salud Dental menu|Dental services menu"
+  },
+  {
+   "name": "dropdown opens on keyboard focus, Escape closes it",
+   "pass": true,
+   "detail": "open=true tabIntoSub=true"
+  },
+  {
+   "name": "accordion title is a keyboard button (Enter toggles, aria-expanded updates)",
+   "pass": true,
+   "detail": "true"
+  },
+  {
+   "name": "accessibility toolbar: reduce motion + text spacing toggle body classes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "appointment popup is a labelled dialog; Escape closes and returns focus",
+   "pass": true,
+   "detail": "role=dialog focusInside=true closed=true"
+  },
+  {
+   "name": "200% zoom (640px CSS width): no horizontal scrolling",
+   "pass": true,
+   "detail": "overflow=0px"
+  },
+  {
+   "name": "viewport allows pinch zoom (no maximum-scale)",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "mobile hamburger is a focusable button operated by Enter",
+   "pass": true,
+   "detail": "true"
+  }
+ ]
+}

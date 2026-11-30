@@ -3,13 +3,13 @@
 // JSON-LD) and the Divi page structure (skip link, accessibility toolbar, header,
 // main content area, footer).
 import { cssHref } from '../lib/pages';
-import { GTM_ID, GA4_ID } from '../lib/site';
 import Header from './Header';
 import Footer from './Footer';
 import JsonLd from './JsonLd';
 import A11yToolbarMarkup, { SkipLinkMarkup } from './generated/A11yToolbarMarkup';
 import SiteScripts from './SiteScripts';
 import Tracking from './Tracking';
+import ConsentBar from './ConsentBar';
 
 function MetaTags({ meta }) {
   return meta.map((m, i) => {
@@ -35,6 +35,7 @@ export function Head({ page }) {
       {yoast ? <JsonLd json={yoast} className="yoast-schema-graph" /> : null}
       <MetaTags meta={metaAfterLd} />
       <link rel="stylesheet" href={cssHref(page.cssKey)} />
+      <link rel="stylesheet" href="/assets/css/additions.css?v=2" />
       <Tracking.Head />
       {customLd.map((j, i) => <JsonLd key={i} json={j} />)}
       {icons.map((l, i) => <link key={i} rel={l.rel} href={l.href.replace('https://www.saluddentalgroupnm.com/', '/')} sizes={l.sizes} />)}
@@ -58,7 +59,8 @@ export function Body({ page, path, children }) {
       </div>
       <span className="et_pb_scroll_top et-pb-icon"></span>
       {(page.jsonldInMain || []).map((j, i) => <JsonLd key={i} json={j} />)}
-      <Tracking.Body gtmId={GTM_ID} ga4Id={GA4_ID} />
+      <Tracking.Body />
+      <ConsentBar />
       <SiteScripts linkOptions={page.linkOptions || []} />
     </body>
   );

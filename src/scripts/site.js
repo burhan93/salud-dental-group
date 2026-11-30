@@ -7,6 +7,8 @@ import { initSliders, initMasonry } from './dnxte';
 import { initAppointmentPopup, initMobileSubmenus, initLocationMaps, initServiceBulletLabels } from './kbs';
 import { initForms } from './forms';
 import { initA11yToolbar } from './a11y-toolbar';
+import { initA11yFixes } from './a11y-fixes';
+import { initConsent } from './consent';
 
 const PROD_ORIGIN = 'https://www.saluddentalgroupnm.com';
 let done = false;
@@ -23,6 +25,8 @@ function safe(fn, ...args) {
 export function initSite({ linkOptions }) {
   if (done) return;
   done = true;
+  safe(initConsent);
+  if (location.hostname !== 'www.saluddentalgroupnm.com') document.querySelectorAll('.sdg-draft-js').forEach((n) => { n.hidden = false; });
   // Divi-generated click targets carry absolute production URLs; keep visitors on the current host.
   const opts = (linkOptions || []).map((o) => ({ ...o, url: o.url.replace(PROD_ORIGIN, '') }));
   safe(initRowClasses);
@@ -40,6 +44,7 @@ export function initSite({ linkOptions }) {
   safe(initLocationMaps);
   safe(initForms);
   safe(initMasonry);
+  safe(initA11yFixes);
   const sliders = safe(initSliders);
   if (sliders && sliders.then) {
     sliders.then(() => {

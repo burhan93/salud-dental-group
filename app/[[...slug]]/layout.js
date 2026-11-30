@@ -3,12 +3,8 @@
 import { getPageByPath, getSpecial, slugToPath } from '../../src/lib/pages';
 import { Head, Body } from '../../src/components/Document';
 
-export const viewport = {
-  width: 'device-width',
-  initialScale: 1,
-  maximumScale: 2,
-  userScalable: true,
-};
+// Pinch-zoom is no longer capped (WCAG 1.4.4); the original limited zoom to 2x.
+export const viewport = { width: 'device-width', initialScale: 1 };
 
 export default async function RootLayout({ children, params }) {
   const { slug } = await params;

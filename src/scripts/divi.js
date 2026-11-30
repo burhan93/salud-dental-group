@@ -192,6 +192,9 @@ export function initSmoothScroll() {
     const header = document.querySelector('.et_pb_sticky_module');
     const offset = header ? header.offsetHeight : 0;
     smoothScrollTo(Math.max(0, target.getBoundingClientRect().top + window.scrollY - offset), 800);
+    // Phase C (WCAG 2.4.3): move keyboard focus to the target, e.g. "Skip to content" -> <main>.
+    if (!target.matches('a[href],button,input,select,textarea,[tabindex]')) target.setAttribute('tabindex', '-1');
+    target.focus({ preventScroll: true });
   });
 }
 

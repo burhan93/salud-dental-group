@@ -68,7 +68,7 @@ export default function HeaderMarkup4895({ slots }) {
                     {" "}
                     <div className="et_pb_menu__menu">
                       {" "}
-                      <nav className="et-menu-nav">
+                      <nav className="et-menu-nav" aria-label="Main menu">
                         {slots.menu_main_menu}
                       </nav>
                       {" "}

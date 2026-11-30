@@ -198,6 +198,46 @@ export default function A11yToolbarMarkup() {
             {" "}
             <li className="pojo-a11y-toolbar-item">
               {" "}
+              <a href="#" className="pojo-a11y-toolbar-link pojo-a11y-btn-reduced-motion" data-action="reduced-motion" data-action-group="toggle" tabIndex="-1" role="button">
+                {" "}
+                <span className="pojo-a11y-toolbar-icon">
+                  <svg version="1.1" width="1em" viewBox="0 0 448 448" xmlns="http://www.w3.org/2000/svg">
+                    <title>
+                      {"Reduce Motion"}
+                    </title>
+                    <path fill="currentColor" d="M224 32C100 32 0 132 0 256s100 224 224 224 224-100 224-224S348 32 224 32zm0 400c-97 0-176-79-176-176S127 80 224 80s176 79 176 176-79 176-176 176zm-48-264h32v176h-32zm64 0h32v176h-32z"></path>
+                  </svg>
+                </span>
+                <span className="pojo-a11y-toolbar-text">
+                  {"Reduce Motion"}
+                </span>
+                {" "}
+              </a>
+              {" "}
+            </li>
+            {" "}
+            <li className="pojo-a11y-toolbar-item">
+              {" "}
+              <a href="#" className="pojo-a11y-toolbar-link pojo-a11y-btn-text-spacing" data-action="text-spacing" data-action-group="toggle" tabIndex="-1" role="button">
+                {" "}
+                <span className="pojo-a11y-toolbar-icon">
+                  <svg version="1.1" width="1em" viewBox="0 0 448 448" xmlns="http://www.w3.org/2000/svg">
+                    <title>
+                      {"Text Spacing"}
+                    </title>
+                    <path fill="currentColor" d="M32 96h384v32H32zm0 96h384v32H32zm0 96h384v32H32zm0 96h256v32H32z"></path>
+                  </svg>
+                </span>
+                <span className="pojo-a11y-toolbar-text">
+                  {"Text Spacing"}
+                </span>
+                {" "}
+              </a>
+              {" "}
+            </li>
+            {" "}
+            <li className="pojo-a11y-toolbar-item">
+              {" "}
               <a href="#" className="pojo-a11y-toolbar-link pojo-a11y-btn-reset" data-action="reset" tabIndex="-1" role="button">
                 {" "}
                 <span className="pojo-a11y-toolbar-icon">
@@ -229,7 +269,7 @@ export default function A11yToolbarMarkup() {
 
 export function SkipLinkMarkup() {
   return (
-    <a id="pojo-a11y-skip-content" className="pojo-skip-link pojo-skip-content" tabIndex="1" accessKey="s" href="#main-content">
+    <a id="pojo-a11y-skip-content" className="pojo-skip-link pojo-skip-content" accessKey="s" href="#main-content">
       {"Skip to content"}
     </a>
   );

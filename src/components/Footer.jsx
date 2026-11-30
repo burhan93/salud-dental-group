@@ -1,6 +1,7 @@
 import FooterMarkup from './generated/FooterMarkup';
 import AppointmentFormMarkup from './generated/AppointmentFormMarkup';
 import Menu from './Menu';
+import FooterCompliance from './FooterCompliance';
 
 const FIELD_IDS = ['name', 'emailadd', 'phonenumber', 'aptdate', 'apttime', 'location', 'reason', 'hearabout', 'comments'];
 
@@ -16,6 +17,7 @@ export default function Footer({ path, pageId, contentHtml = '' }) {
       slots={{
         menu_footer_menu: <Menu id="menu-footer-menu" currentPath={path} currentPageId={pageId} />,
         menu_footer_menu_services: <Menu id="menu-footer-menu-services" currentPath={path} currentPageId={pageId} />,
+        compliance: <FooterCompliance />,
         appointmentForm: <AppointmentFormMarkup instance={contentHasForm ? 2 : 1} path={path} omitIds={omitIds} />,
       }}
     />

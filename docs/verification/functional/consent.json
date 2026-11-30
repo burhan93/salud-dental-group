@@ -1,0 +1,70 @@
+{
+ "date": "2026-11-30T10:27:54.684Z",
+ "results": [
+  {
+   "name": "banner visible on first visit",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Consent Mode v2 defaults all denied",
+   "pass": true,
+   "detail": "{\"analytics_storage\":\"denied\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"ad_personalization\":\"denied\",\"wait_for_update\":500}"
+  },
+  {
+   "name": "no tracking requests before a choice",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "Deny: banner hidden on next page",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Deny: zero analytics/advertising requests",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "footer \"Privacy settings\" reopens preferences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Preferences (analytics on): GTM + GA4 requested once",
+   "pass": true,
+   "detail": "https://www.googletagmanager.com/gtm.js,https://www.googletagmanager.com/gtag/js"
+  },
+  {
+   "name": "Preferences: analytics granted, advertising denied",
+   "pass": true,
+   "detail": "{\"analytics_storage\":\"granted\",\"ad_storage\":\"denied\",\"ad_user_data\":\"denied\",\"ad_personalization\":\"denied\"}"
+  },
+  {
+   "name": "Withdrawal: no tracking on next page",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "Allow: GTM and GA4 load exactly once (no duplicates)",
+   "pass": true,
+   "detail": "gtm=1 ga=1"
+  },
+  {
+   "name": "Form values never appear in tracking requests",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "GPC: no banner and zero tracking requests",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "name": "Preview host: Allow does not load tags",
+   "pass": true,
+   "detail": "0"
+  }
+ ]
+}

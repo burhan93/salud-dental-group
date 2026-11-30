@@ -3,6 +3,23 @@
 
 const PROD_HOST = 'www.saluddentalgroupnm.com';
 
+// Content Security Policy: only the third parties the original site uses (Google Tag
+// Manager / Analytics, reCAPTCHA, Google Maps embeds). 'unsafe-inline' is required for
+// Next.js' inline bootstrap scripts on statically generated pages (no per-request nonce).
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.google.com https://www.gstatic.com",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com https://*.google.com https://*.gstatic.com https://*.googleapis.com",
+  "font-src 'self' data:",
+  "connect-src 'self' https://www.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://www.google.com",
+  "frame-src https://www.google.com https://www.googletagmanager.com https://maps.google.com",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "frame-ancestors 'self'",
+].join('; ');
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // WordPress permalinks end with "/". The redirect for slash-less URLs is issued by
@@ -11,7 +28,8 @@ const nextConfig = {
   skipTrailingSlashRedirect: true,
   poweredByHeader: false,
   reactStrictMode: true,
-  images: { unoptimized: true }, // original image files and URLs are preserved as-is
+  images: { unoptimized: true },
+  experimental: { globalNotFound: true }, // WordPress-styled 404 for unmatched URLs // original image files and URLs are preserved as-is
   async redirects() {
     // Historical redirects that exist on the WordPress site (preserved, same status codes).
     const r = (source, destination, statusCode = 301) => ({ source, destination, statusCode });
@@ -60,6 +78,7 @@ const nextConfig = {
       { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
       { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
       { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains' },
+      { key: 'Content-Security-Policy', value: CSP },
     ];
     return [
       { source: '/:path*', headers: security },

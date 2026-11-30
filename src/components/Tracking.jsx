@@ -1,36 +1,18 @@
-// Google Tag Manager (GTM-NVLNWGR) and GA4 (G-Z1XN6VWXBM) exactly as installed on the
-// original site, with one safety gate: the tags only load on the production host, so
-// Vercel preview/review deployments never send analytics or advertising events.
-import { GTM_ID, GA4_ID, PROD_HOST } from '../lib/site';
-
-const gate = `location.hostname===${JSON.stringify(PROD_HOST)}`;
-
+// Google Consent Mode v2 defaults (all denied) are set before any tag can load.
+// Google Tag Manager (GTM-NVLNWGR) and GA4 (G-Z1XN6VWXBM) — the tags the original site
+// used — are loaded by src/scripts/consent.js ONLY after the visitor chooses Allow, and
+// only on the production host. Deny / Global Privacy Control => no analytics or
+// advertising requests. The GTM <noscript> iframe is not emitted because consent
+// cannot be collected without JavaScript.
 function Head() {
-  const gtm = `if(${gate}){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer',${JSON.stringify(GTM_ID)});}`;
-  return <script dangerouslySetInnerHTML={{ __html: gtm }} />;
+  const defaults = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+gtag('set','ads_data_redaction',true);`;
+  return <script dangerouslySetInnerHTML={{ __html: defaults }} />;
 }
 
 function Body() {
-  const ga = `if(${gate}){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';document.head.appendChild(g);
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', '${GA4_ID}');}`;
-  const isProdBuild = process.env.VERCEL_ENV === 'production';
-  return (
-    <>
-      <script dangerouslySetInnerHTML={{ __html: ga }} />
-      {isProdBuild ? (
-        <noscript>
-          <iframe src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`} height="0" width="0" style={{ display: 'none', visibility: 'hidden' }}></iframe>
-        </noscript>
-      ) : null}
-    </>
-  );
+  return null;
 }
 
 const Tracking = { Head, Body };

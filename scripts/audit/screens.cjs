@@ -14,9 +14,12 @@ const key = (p) => (p.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'index');
 
 (async () => {
   fs.mkdirSync(outDir, { recursive: true });
+  const marks = {};
   const browser = await chromium.launch();
   for (const w of widths) {
     const ctx = await browser.newContext({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1, reducedMotion: 'no-preference' });
+    // Pre-set a "Deny" cookie choice so the consent bar does not cover content (no effect on the original site).
+    await ctx.addInitScript(() => { try { localStorage.setItem('sdg-consent-v1', JSON.stringify({ analytics: false, advertising: false })); } catch (e) { /* ignore */ } });
     for (const p of paths) {
       const page = await ctx.newPage();
       try {
@@ -27,6 +30,9 @@ const key = (p) => (p.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'index');
         await page.addStyleTag({ content: '.grecaptcha-badge{visibility:hidden!important} *,*:before,*:after{caret-color:transparent!important}' });
         await page.waitForTimeout(1200);
         await page.screenshot({ path: path.join(outDir, `${key(p)}@${w}.png`), fullPage: true });
+        // y of the footer copyright/compliance row: the only area changed by authorized Phase C additions
+        const fy = await page.evaluate(() => { const e = document.querySelector('.et_pb_row_1_tb_footer'); return e ? Math.round(e.getBoundingClientRect().top + window.scrollY) : null; });
+        marks[`${key(p)}@${w}.png`] = fy;
         process.stdout.write('.');
       } catch (e) {
         console.log('\nFAIL', p, w, String(e).slice(0, 100));
@@ -36,5 +42,9 @@ const key = (p) => (p.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'index');
     await ctx.close();
   }
   await browser.close();
+  const mf = path.join(outDir, '_footer-rows.json');
+  let prev = {};
+  try { prev = JSON.parse(fs.readFileSync(mf, 'utf8')); } catch (e) { prev = {}; }
+  fs.writeFileSync(mf, JSON.stringify({ ...prev, ...marks }, null, 1));
   console.log('\ndone');
 })();

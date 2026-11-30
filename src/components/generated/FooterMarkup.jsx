@@ -87,7 +87,7 @@ export default function FooterMarkup({ slots }) {
                     {" "}
                     <div className="et_pb_menu__menu">
                       {" "}
-                      <nav className="et-menu-nav">
+                      <nav className="et-menu-nav" aria-label="About Salud Dental menu">
                         {slots.menu_footer_menu}
                       </nav>
                       {" "}
@@ -129,7 +129,7 @@ export default function FooterMarkup({ slots }) {
                     {" "}
                     <div className="et_pb_menu__menu">
                       {" "}
-                      <nav className="et-menu-nav">
+                      <nav className="et-menu-nav" aria-label="Dental services menu">
                         {slots.menu_footer_menu_services}
                       </nav>
                       {" "}
@@ -161,10 +161,7 @@ export default function FooterMarkup({ slots }) {
               <div className="et_pb_module et_pb_text et_pb_text_3_tb_footer kbs-copy-text et_pb_text_align_center et_pb_bg_layout_light">
                 {" "}
                 <div className="et_pb_text_inner">
-                  {"© 2026. Salud Dental Group. All Rights Reserved.  |  Powered By "}
-                  <a href="https://www.kbizzsolutions.com/" target="_blank">
-                    {"K Business Solutions Inc."}
-                  </a>
+                  {slots.compliance}
                 </div>
                 {" "}
               </div>

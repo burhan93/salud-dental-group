@@ -47,7 +47,7 @@ async function check(name, fn) {
 
   await check('accordion: click opens item, closes previous', async () => {
     const items = page.locator('#main-content .et_pb_accordion').first().locator('.et_pb_accordion_item');
-    await items.nth(1).locator('.et_pb_toggle_title').click();
+    await items.nth(1).locator('.et_pb_toggle_title').click({ position: { x: 20, y: 10 } });
     await page.waitForTimeout(1000);
     const a0 = await items.nth(0).getAttribute('class');
     const a1 = await items.nth(1).getAttribute('class');
