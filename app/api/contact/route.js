@@ -59,6 +59,11 @@ export async function POST(request) {
   if (clean.phonenum && clean.phonenum.replace(/\D/g, '').length < 10) {
     invalid.push({ field: 'phonenum', message: 'Please fill out this field.' });
   }
+  // Owner request: privacy/terms consent is mandatory on every form (SMS opt-in stays optional).
+  if (data.privacy_consent !== '1') {
+    invalid.push({ field: 'privacy_consent', message: 'Please accept the Privacy Policy and Terms of Use to continue.' });
+  }
+  clean.privacy_consent = data.privacy_consent === '1' ? 'yes' : 'no';
   if (invalid.length) {
     return reply(200, { status: 'validation_failed', message: 'One or more fields have an error. Please check and try again.', invalid_fields: invalid });
   }

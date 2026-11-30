@@ -30,3 +30,23 @@ authorises (policies, footer compliance block, cookie bar, accessibility-toolbar
 
 Not changed (owned by SEO team or requires approval): titles, meta descriptions, canonicals, robots of existing
 pages, headings, schema, internal content links, existing alt text, brand colours (contrast D1).
+
+## Owner-requested visual refresh (2026-11-30, after production push)
+
+Requested explicitly by the owner, outside the original design freeze. Brand colours/fonts only.
+
+| # | Scope | Change | Notes |
+|---|---|---|---|
+| V1 | header submenus (desktop) | Floating white card, green top accent, rounded corners, soft shadow, no dashed rules, sentence-case items, hover tint + slide, fade-in | `public/assets/css/enhancements.css` §1; keyboard behaviour unchanged |
+| V2 | home page | Hero entrance animation; content modules fade/slide in on scroll (opacity/transform only) | `src/scripts/enhance.js`; off for `prefers-reduced-motion` and toolbar "Reduce Motion"; location maps excluded |
+| V3 | footer (all pages) | Disclaimer/copyright/links in sentence case instead of uppercase | §3 |
+| V4 | buttons (all pages) | Light sheen sweep + 2 px lift on hover/focus | Sheen applied only while hovered so resting contrast stays auditable |
+| V5 | home page | Minimal hover feedback: blurb lift + icon zoom, image zoom, logo lift, testimonial lift, accordion title colour, animated link underline, carousel bullet lift | §5 |
+| V6 | home + /special-offers/ | "$99 New Patient Special" and "$19.99 Emergency Exam Special" images replaced by text cards with the exact wording + "Request An Appointment" button | `src/lib/enhancements.js`; text styled as `<p>` so the heading outline is unchanged |
+| V7 | all appointment forms | Modern field styling (rounded, soft fill, blue focus ring, error state), rounded popup | §7 |
+| V8 | all appointment forms | New **required** consent: "I agree to the Privacy Policy and Terms of Use. I understand this form is for appointment requests only, not for emergencies or detailed health information." Validated in the browser (message + focus) and on the server (`/api/contact`). The SMS opt-in checkbox is now optional (its own text says consent is not a condition of purchase) | Wording pending client/legal approval (APPROVALS P10) |
+
+Regression after these changes: functional 21/21, keyboard 10/10, consent 13/13, agentic 3/3, W3C 0 new errors
+(80 remaining SEO-owned heading messages), axe 0 new violations / 0 lost features (2,472 → 605 nodes). SEO: titles,
+descriptions, canonicals, robots, schema and headings unchanged; main-content text changes on 48 pages are the
+added consent sentence (form pages) and the text specials.

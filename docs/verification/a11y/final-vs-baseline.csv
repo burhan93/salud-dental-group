@@ -1,5 +1,5 @@
 page,baseline_violation_nodes,candidate_violation_nodes,new_or_increased_violations,lost_features,result
-/,74,16,,,PASS
+/,74,9,,,PASS
 /about-us/,16,11,,,PASS
 /blog/,17,9,,,PASS
 /contact-us/,20,10,,,PASS

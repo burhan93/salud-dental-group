@@ -7,7 +7,7 @@ const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 const MSG = {
   required: 'Please fill out this field.',
   email: 'Please enter an email address.',
-  acceptance: 'Please accept the terms to proceed.',
+  acceptance: 'Please accept the Privacy Policy and Terms of Use to continue.',
   validation: 'One or more fields have an error. Please check and try again.',
   failed: 'There was an error trying to send your message. Please try again later.',
   spam: 'There was an error trying to send your message. Please try again later.',
@@ -190,6 +190,7 @@ function recaptchaToken() {
 function controlWrap(el) { return el.closest('.wpcf7-form-control-wrap'); }
 
 function clearErrors(form) {
+  $$('.sdg-consent-field.sdg-invalid', form).forEach((f) => f.classList.toggle('sdg-invalid', false));
   $$('.wpcf7-not-valid-tip', form).forEach((t) => t.remove());
   $$('.wpcf7-not-valid', form).forEach((c) => { c.classList.remove('wpcf7-not-valid'); c.setAttribute('aria-invalid', 'false'); c.removeAttribute('aria-describedby'); });
   const sr = form.parentElement.querySelector('.screen-reader-response');
@@ -204,6 +205,11 @@ function validate(form) {
     const v = ctl.value.trim();
     if (ctl.classList.contains('wpcf7-validates-as-required') && !v) errors.push([wrap, ctl, MSG.required]);
     else if (ctl.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) errors.push([wrap, ctl, MSG.email]);
+  });
+  // Required privacy/terms consent (owner request). The SMS opt-in stays optional.
+  $$('.sdg-required-consent', form).forEach((c) => {
+    const box = c.querySelector('input[type=checkbox]');
+    if (box && !box.checked) errors.push([c.closest('.wpcf7-form-control-wrap'), box, MSG.acceptance]);
   });
   return errors;
 }
@@ -253,17 +259,23 @@ function initForm(form) {
     sp.className = 'wpcf7-spinner';
     submit.insertAdjacentElement('afterend', sp);
   }
-  // Acceptance checkbox: submit disabled until checked (CF7 default).
-  const acceptance = $$('.wpcf7-acceptance input[type=checkbox]', form);
-  const syncAcceptance = () => { if (submit) submit.disabled = acceptance.some((c) => !c.checked); };
-  acceptance.forEach((c) => c.addEventListener('change', syncAcceptance));
-  syncAcceptance();
+  // Owner request: the privacy/terms consent is mandatory and validated on submit with a
+  // visible message (instead of silently disabling the button). The SMS opt-in checkbox is
+  // optional because its own text says consent is not a condition of purchase.
+  $$('.sdg-required-consent input[type=checkbox]', form).forEach((c) => c.addEventListener('change', () => {
+    if (c.checked) clearErrors(form);
+  }));
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     clearErrors(form);
     const errors = validate(form);
-    if (errors.length) { showErrors(form, errors); return; }
+    if (errors.length) {
+      showErrors(form, errors);
+      errors.forEach(([wrap]) => { const f = wrap && wrap.closest('.sdg-consent-field'); if (f) f.classList.add('sdg-invalid'); });
+      errors[0][1].focus();
+      return;
+    }
     setStatus(form, 'submitting', undefined);
     const token = await recaptchaToken();
     const hidden = form.querySelector('input[name=_wpcf7_recaptcha_response]');

@@ -173,8 +173,10 @@ def main():
     fjsx = fjsx.replace('defaultValue="wpcf7-f3206-o1"', "defaultValue={`wpcf7-f3206-o${instance}`}")
     for fid in ("name", "emailadd", "phonenumber", "aptdate", "apttime", "location", "reason", "hearabout", "comments"):
         fjsx = fjsx.replace(f'id="{fid}"', f'id={{omitIds.includes("{fid}") ? undefined : "{fid}"}}')
+    # Owner request: required privacy consent rendered just above the submit row
+    fjsx = re.sub(r'(\n\s*)<div className="kbs-submit-row">', r'\1{consent}\1<div className="kbs-submit-row">', fjsx, count=1)
     open(os.path.join(out_dir, "AppointmentFormMarkup.jsx"), "w").write(
-        banner + "export default function AppointmentFormMarkup({ instance = 1, path = '/', omitIds = [] }) {\n  return (\n" + fjsx + "  );\n}\n")
+        banner + "export default function AppointmentFormMarkup({ instance = 1, path = '/', omitIds = [], consent = null }) {\n  return (\n" + fjsx + "  );\n}\n")
     json.dump(menus, open(os.path.join(repo, "src/data/menus.json"), "w"), indent=1, ensure_ascii=False)
     print("menus:", {k: len(v) for k, v in menus.items()})
 

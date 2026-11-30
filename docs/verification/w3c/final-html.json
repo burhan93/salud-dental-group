@@ -1,7 +1,7 @@
 {
  "tool": "vnu-jar (W3C Nu HTML Checker)",
  "version": "26.11.28",
- "date": "2026-11-30T11:49:39.979Z",
+ "date": "2026-11-30T14:07:34.104Z",
  "pages": {
   "about-us.html": {
    "errors": [],
@@ -159,7 +159,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "3f7a8d5\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "3f7a8d5\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -245,6 +250,11 @@
      "line": 205,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 205,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 205,
@@ -394,7 +404,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 3,
@@ -500,6 +515,11 @@
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 82,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 82,
@@ -679,7 +699,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "1d9aa1c\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "1d9aa1c\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -765,6 +790,11 @@
      "line": 206,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 206,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 206,
@@ -950,7 +980,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "910aada\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "910aada\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -1021,6 +1056,11 @@
      "line": 331,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 333,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 334,
@@ -1101,6 +1141,11 @@
      "line": 378,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 378,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 378,
@@ -1280,7 +1325,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "1bca2fd\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "1bca2fd\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -1310,7 +1360,7 @@
     {
      "line": 372,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "e=\"3206\"/><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.2.6\"/><inp"
+     "extract": "e=\"3206\"/><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.2.6\"/><input"
     },
     {
      "line": 372,
@@ -1366,6 +1416,11 @@
      "line": 372,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 372,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 372,
@@ -1515,7 +1570,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 3,
@@ -1641,6 +1701,11 @@
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 82,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 82,
@@ -1825,7 +1890,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "490685a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "490685a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -1871,16 +1941,6 @@
      "line": 243,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "ode_wrap\"><img alt=\"Insurance Plans\" class=\"et-waypoint et_pb_animation_top et_pb_animation_top_tablet et_pb_animation_top_phone wp-image-19\" decoding=\"async\" h"
-    },
-    {
-     "line": 266,
-     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "age_wrap\"><img alt=\"New Patient Special\" class=\"wp-image-21\" decoding=\"async\" height=\"370\" loading=\"lazy\" sizes=\"(min-width: 0px) and (max-width: 480px) 480px, "
-    },
-    {
-     "line": 278,
-     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "age_wrap\"><img alt=\"Emergency Special\" class=\"wp-image-18\" decoding=\"async\" height=\"370\" loading=\"lazy\" sizes=\"(min-width: 0px) and (max-width: 480px) 480px, (m"
     },
     {
      "line": 296,
@@ -2051,6 +2111,11 @@
      "line": 1247,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 1247,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 1247,
@@ -2230,7 +2295,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "69c4073\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "69c4073\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -2316,6 +2386,11 @@
      "line": 206,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 206,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 206,
@@ -2501,7 +2576,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "d134397\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "d134397\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -2706,6 +2786,11 @@
     {
      "line": 933,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 933,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "-row\"> <p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Request An Appointment\"/> </p> "
     },
     {
@@ -2887,7 +2972,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2c68aea\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2c68aea\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -2968,6 +3058,11 @@
      "line": 225,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 225,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 225,
@@ -3153,7 +3248,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "b8c643e\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "b8c643e\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -3234,6 +3334,11 @@
      "line": 225,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 225,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 225,
@@ -3383,7 +3488,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 3,
@@ -3448,7 +3558,7 @@
     {
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "=\"en_US\"/><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f3206-o1\"/><inpu"
+     "extract": "=\"en_US\"/><input type=\"hidden\" name=\"_wpcf7_unit_tag\" value=\"wpcf7-f3206-o1\"/><input"
     },
     {
      "line": 82,
@@ -3494,6 +3604,11 @@
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 82,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 82,
@@ -3643,7 +3758,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 3,
@@ -3769,6 +3889,11 @@
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 82,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 82,
@@ -3954,7 +4079,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "d3a2eb7\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "d3a2eb7\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -4045,6 +4175,11 @@
      "line": 214,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 214,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 214,
@@ -4224,7 +4359,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -4305,6 +4445,11 @@
      "line": 236,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 236,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 236,
@@ -4480,7 +4625,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "1aedd95\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "1aedd95\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -4561,6 +4711,11 @@
      "line": 194,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 194,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 194,
@@ -4746,7 +4901,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "baf0afe\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "baf0afe\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -4812,6 +4972,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -4887,6 +5052,11 @@
      "line": 746,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 746,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 746,
@@ -5057,7 +5227,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "fbbea42\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "fbbea42\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -5123,6 +5298,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -5203,6 +5383,11 @@
      "line": 784,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 784,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 784,
@@ -5373,7 +5558,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "ec08230\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "ec08230\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -5439,6 +5629,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -5514,6 +5709,11 @@
      "line": 777,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 777,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 777,
@@ -5689,7 +5889,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "e353d44\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "e353d44\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -5755,6 +5960,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -5830,6 +6040,11 @@
      "line": 749,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 749,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 749,
@@ -6015,7 +6230,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "afb136f\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "afb136f\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -6081,6 +6301,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -6156,6 +6381,11 @@
      "line": 753,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 753,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 753,
@@ -6341,7 +6571,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "bf92cf2\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "bf92cf2\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -6407,6 +6642,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -6482,6 +6722,11 @@
      "line": 755,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 755,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 755,
@@ -6667,7 +6912,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "960b581\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "960b581\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -6733,6 +6983,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -6808,6 +7063,11 @@
      "line": 752,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 752,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 752,
@@ -6978,7 +7238,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "8445393\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "8445393\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -7044,6 +7309,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -7119,6 +7389,11 @@
      "line": 729,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 729,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 729,
@@ -7304,7 +7579,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "9c70e53\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "9c70e53\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -7370,6 +7650,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -7445,6 +7730,11 @@
      "line": 751,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 751,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 751,
@@ -7630,7 +7920,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "10cff62\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "10cff62\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -7696,6 +7991,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -7771,6 +8071,11 @@
      "line": 750,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 750,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 750,
@@ -7956,7 +8261,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2925431\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2925431\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -8022,6 +8332,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -8097,6 +8412,11 @@
      "line": 752,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 752,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 752,
@@ -8267,7 +8587,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "b29445f\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "b29445f\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -8333,6 +8658,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -8408,6 +8738,11 @@
      "line": 758,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 758,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 758,
@@ -8578,7 +8913,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "9d18d99\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "9d18d99\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -8644,6 +8984,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -8719,6 +9064,11 @@
      "line": 751,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 751,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 751,
@@ -8904,7 +9254,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "67a582a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "67a582a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -8970,6 +9325,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -9045,6 +9405,11 @@
      "line": 800,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 800,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 800,
@@ -9230,7 +9595,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "32bd007\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "32bd007\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -9296,6 +9666,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -9371,6 +9746,11 @@
      "line": 754,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 754,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 754,
@@ -9541,7 +9921,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "43cc5c1\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "43cc5c1\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -9607,6 +9992,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -9682,6 +10072,11 @@
      "line": 758,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 758,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 758,
@@ -9852,7 +10247,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "07c23f0\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "07c23f0\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -9918,6 +10318,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -9993,6 +10398,11 @@
      "line": 722,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 722,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 722,
@@ -10178,7 +10588,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "db083a7\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "db083a7\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -10244,6 +10659,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -10319,6 +10739,11 @@
      "line": 750,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 750,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 750,
@@ -10489,7 +10914,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "849d756\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "849d756\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -10555,6 +10985,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -10630,6 +11065,11 @@
      "line": 763,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 763,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 763,
@@ -10815,7 +11255,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "55deddb\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "55deddb\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -10881,6 +11326,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -10956,6 +11406,11 @@
      "line": 801,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 801,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 801,
@@ -11126,7 +11581,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "4db599a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "4db599a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -11192,6 +11652,11 @@
      "line": 198,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 201,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 202,
@@ -11267,6 +11732,11 @@
      "line": 755,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 755,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 755,
@@ -11452,7 +11922,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "4c7b023\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "4c7b023\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -11520,6 +11995,11 @@
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
     },
     {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
+    },
+    {
      "line": 201,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "ow\">\n\t\t<p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Request An Appointment\"/>\n\t\t</p"
@@ -11552,7 +12032,7 @@
     {
      "line": 776,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "3206-o2\"/><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"0\"/><inpu"
+     "extract": "3206-o2\"/><input type=\"hidden\" name=\"_wpcf7_container_post\" value=\"0\"/><input"
     },
     {
      "line": 776,
@@ -11593,6 +12073,11 @@
      "line": 776,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 776,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 776,
@@ -11768,7 +12253,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "6af8dc0\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "6af8dc0\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -11834,6 +12324,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -11909,6 +12404,11 @@
      "line": 748,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 748,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 748,
@@ -12084,7 +12584,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "c020407\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "c020407\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -12150,6 +12655,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -12225,6 +12735,11 @@
      "line": 772,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 772,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 772,
@@ -12410,7 +12925,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "777cf58\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "777cf58\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -12476,6 +12996,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -12551,6 +13076,11 @@
      "line": 753,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 753,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 753,
@@ -12736,7 +13266,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "53a68bf\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "53a68bf\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -12802,6 +13337,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -12877,6 +13417,11 @@
      "line": 742,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 742,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 742,
@@ -13062,7 +13607,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "e1eabab\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "e1eabab\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -13128,6 +13678,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -13203,6 +13758,11 @@
      "line": 751,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 751,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 751,
@@ -13373,7 +13933,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "01d6bd7\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "01d6bd7\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -13439,6 +14004,11 @@
      "line": 198,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 201,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 202,
@@ -13519,6 +14089,11 @@
      "line": 781,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 781,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 781,
@@ -13689,7 +14264,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "64470cd\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "64470cd\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -13755,6 +14335,11 @@
      "line": 198,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 201,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 202,
@@ -13830,6 +14415,11 @@
      "line": 769,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 769,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 769,
@@ -14015,7 +14605,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "db97145\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "db97145\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -14081,6 +14676,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -14156,6 +14756,11 @@
      "line": 767,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 767,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 767,
@@ -14341,7 +14946,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "11302c9\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "11302c9\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -14407,6 +15017,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -14482,6 +15097,11 @@
      "line": 771,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 771,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 771,
@@ -14652,7 +15272,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "d970871\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "d970871\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -14718,6 +15343,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -14793,6 +15423,11 @@
      "line": 781,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 781,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 781,
@@ -14978,7 +15613,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "d851ecb\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "d851ecb\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -15044,6 +15684,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -15119,6 +15764,11 @@
      "line": 743,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 743,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 743,
@@ -15289,7 +15939,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "f77d0ad\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "f77d0ad\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -15355,6 +16010,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -15430,6 +16090,11 @@
      "line": 776,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 776,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 776,
@@ -15600,7 +16265,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "67178a1\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "67178a1\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -15666,6 +16336,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -15741,6 +16416,11 @@
      "line": 783,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 783,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 783,
@@ -15926,7 +16606,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "0275983\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "0275983\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -15992,6 +16677,11 @@
      "line": 197,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 201,
@@ -16067,6 +16757,11 @@
      "line": 777,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 777,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 777,
@@ -16252,7 +16947,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "4c77ea1\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "4c77ea1\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -16318,6 +17018,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -16393,6 +17098,11 @@
      "line": 761,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 761,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 761,
@@ -16563,7 +17273,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "14ca91a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "14ca91a\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -16631,6 +17346,11 @@
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
     },
     {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
+    },
+    {
      "line": 201,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "ow\">\n\t\t<p><input class=\"wpcf7-form-control wpcf7-submit has-spinner\" type=\"submit\" value=\"Request An Appointment\"/>\n\t\t</p"
@@ -16648,7 +17368,7 @@
     {
      "line": 773,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "e=\"3206\"/><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.2.6\"/><input"
+     "extract": "e=\"3206\"/><input type=\"hidden\" name=\"_wpcf7_version\" value=\"6.2.6\"/><i"
     },
     {
      "line": 773,
@@ -16704,6 +17424,11 @@
      "line": 773,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 773,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 773,
@@ -16874,7 +17599,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "30167ee\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "30167ee\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -16940,6 +17670,11 @@
      "line": 198,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 201,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 202,
@@ -17015,6 +17750,11 @@
      "line": 752,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 752,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 752,
@@ -17200,7 +17940,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "a3019ed\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "a3019ed\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -17266,6 +18011,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -17341,6 +18091,11 @@
      "line": 761,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 761,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 761,
@@ -17516,7 +18271,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "1553b9c\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "1553b9c\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -17582,6 +18342,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -17657,6 +18422,11 @@
      "line": 743,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 743,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 743,
@@ -17827,7 +18597,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "664f228\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "664f228\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -17893,6 +18668,11 @@
      "line": 201,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 204,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 205,
@@ -17968,6 +18748,11 @@
      "line": 763,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 763,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 763,
@@ -18153,7 +18938,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "e08b0b4\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "e08b0b4\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -18219,6 +19009,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -18294,6 +19089,11 @@
      "line": 752,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 752,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 752,
@@ -18469,7 +19269,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "a0f6ec6\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "a0f6ec6\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -18535,6 +19340,11 @@
      "line": 195,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 198,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 199,
@@ -18615,6 +19425,11 @@
      "line": 761,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 761,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 761,
@@ -18800,7 +19615,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "59cd2b0\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "59cd2b0\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -18866,6 +19686,11 @@
      "line": 196,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" name=\"consent\" type=\"checkbox\" value=\"1\"/><span "
+    },
+    {
+     "line": 199,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" name=\"privacy_consent\" value=\"1\" aria-required=\"true\" /><span "
     },
     {
      "line": 200,
@@ -18941,6 +19766,11 @@
      "line": 765,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 765,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 765,
@@ -19090,7 +19920,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 3,
@@ -19171,6 +20006,11 @@
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 82,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 82,
@@ -19356,22 +20196,17 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "05c8b29\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "05c8b29\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "age_wrap\"><img decoding=\"async\" width=\"214\" height=\"102\" src=\"/wp-content/uploads/logo.webp\" alt=\"Salud Dental Group NM\" title=\"\" class=\"wp-image-311\"/></span"
-    },
-    {
-     "line": 151,
-     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "age_wrap\"><img alt=\"New Patient Special\" class=\"wp-image-21\" decoding=\"async\" fetchpriority=\"high\" height=\"370\" sizes=\"(min-width: 0px) and (max-width: 480px) 4"
-    },
-    {
-     "line": 163,
-     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "age_wrap\"><img alt=\"Emergency Special\" class=\"wp-image-18\" decoding=\"async\" height=\"370\" sizes=\"(min-width: 0px) and (max-width: 480px) 480px, (min-width: 481px"
     },
     {
      "line": 182,
@@ -19447,6 +20282,11 @@
      "line": 200,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 200,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 200,
@@ -19596,7 +20436,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "2396214\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 3,
@@ -19707,6 +20552,11 @@
      "line": 82,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 82,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 82,
@@ -19881,7 +20731,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "98843f8\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "98843f8\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -19972,6 +20827,11 @@
      "line": 203,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 203,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 203,
@@ -20086,7 +20946,12 @@
     {
      "line": 1,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
-     "extract": "18296cf\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><scrip"
+     "extract": "18296cf\"/><link rel=\"stylesheet\" href=\"/assets/css/additions.css?v=2\"/><link "
+    },
+    {
+     "line": 1,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "css?v=2\"/><link rel=\"stylesheet\" href=\"/assets/css/enhancements.css?v=3\"/><scrip"
     },
     {
      "line": 34,
@@ -20172,6 +21037,11 @@
      "line": 129,
      "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
      "extract": "m\"><label><input aria-invalid=\"false\" type=\"checkbox\" name=\"consent\" value=\"1\"/><span "
+    },
+    {
+     "line": 129,
+     "message": "Trailing slash on void elements has no effect and interacts badly with unquoted attribute values.",
+     "extract": "m\"><label><input type=\"checkbox\" aria-required=\"true\" name=\"privacy_consent\" value=\"1\"/><span "
     },
     {
      "line": 129,

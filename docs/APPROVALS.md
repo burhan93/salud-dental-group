@@ -19,6 +19,8 @@ Status for every item in this section:
 | P6 | Privacy Policy — "Additional Privacy Information" section appended (existing 2021 text kept word for word) | /privacy-policy/ | Describes tested cookie/consent/GPC/DNT behaviour, Google Maps/reCAPTCHA, SMS, children, retention. Existing text contains claims the client should review (e.g. "we may also obtain information from publicly available sources on your browsing activity"). |
 | P7 | HTML sitemap (new) | /sitemap/ | |
 | P8 | Footer: dental disclaimer, qualified copyright notice, "SEO & AI Powered by K Business Solutions Inc.", policy links, "Privacy settings" | every page | Replaces "© 2026. Salud Dental Group. All Rights Reserved. \| Powered By K Business Solutions Inc." |
+| P10 | Required form consent wording ("I agree to the Privacy Policy and Terms of Use…") and SMS opt-in now optional | all forms | Owner-requested; confirm wording with the client. |
+| P11 | Owner-requested visual refresh (submenus, home animations, hover effects, shiny buttons, text-based specials, form styling, sentence-case footer) | all pages | See docs/verification/phase-c-changes.md V1–V8; client sign-off on the new look before cutover. |
 | P9 | New policy pages are `noindex, follow` and not in `page-sitemap.xml` until approved | — | SEO team decides indexing/sitemap inclusion at approval. |
 
 ## Client facts — NEEDS CONFIRMATION

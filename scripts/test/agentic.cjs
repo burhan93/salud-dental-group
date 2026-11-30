@@ -21,7 +21,9 @@ const rec = (name, pass, detail = '') => { results.push({ name, pass, detail });
   try {
     const nav = p.getByRole('navigation', { name: 'Main menu' });
     await nav.getByRole('link', { name: 'Services' }).hover();
+    await p.waitForTimeout(400); // submenus fade in (0.22 s)
     await nav.getByRole('link', { name: 'Restorative Dentistry' }).hover();
+    await p.waitForTimeout(400);
     await nav.getByRole('link', { name: 'Dental Implants', exact: true }).click();
     await p.waitForLoadState('domcontentloaded');
     const h1 = await p.getByRole('heading', { level: 1 }).first().innerText();
@@ -48,7 +50,7 @@ const rec = (name, pass, detail = '') => { results.push({ name, pass, detail });
     await form.getByLabel('Location').selectOption({ label: 'Bernalillo, NM' });
     await form.getByLabel('Reason for Your Visit').selectOption({ label: 'Dental Exam' });
     await form.getByLabel('How did you hear about us?').selectOption({ label: 'Google' });
-    await form.getByRole('checkbox').check();
+    await form.getByRole('checkbox', { name: /I agree to the Privacy Policy/ }).check();
     const btn = form.getByRole('button', { name: 'Request An Appointment' });
     if (flag === '--no-submit') { rec('3. complete appointment form by labels', await btn.isEnabled(), 'not submitted'); }
     else {

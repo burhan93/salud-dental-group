@@ -1,0 +1,98 @@
+/* Owner-requested visual refresh (2026-11-30). Brand colours only:
+   blue #1b75bc, green #8cc63f, text #333, Poppins. All motion is disabled for
+   prefers-reduced-motion and for the toolbar's "Reduce Motion" setting. */
+:root{--sdg-blue:#1b75bc;--sdg-blue-dark:#155e97;--sdg-green:#8cc63f;--sdg-green-dark:#4c7a1d;--sdg-ink:#1f2933;--sdg-soft:#f3f8fc;--sdg-ease:cubic-bezier(.22,.61,.36,1)}
+
+/* 1. Submenus: floating card, soft shadow, no dashed rules, smooth reveal */
+@media (min-width:981px){
+  #kbs-main-menu ul.sub-menu{background:#fff!important;border:0!important;border-top:3px solid var(--sdg-green)!important;border-radius:0 0 12px 12px;box-shadow:0 18px 40px rgba(16,42,67,.16),0 2px 6px rgba(16,42,67,.08)!important;padding:8px!important;width:290px!important;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .22s var(--sdg-ease),transform .22s var(--sdg-ease),visibility .22s}
+  #kbs-main-menu ul li .sub-menu ul{left:290px!important;top:-11px!important;border-top:0!important;border-radius:12px}
+  #kbs-main-menu li:hover>ul.sub-menu,#kbs-main-menu li.et-show-dropdown>ul.sub-menu,#kbs-main-menu li.sdg-focus-open>ul.sub-menu{opacity:1;visibility:visible;transform:none}
+  #kbs-main-menu ul.sub-menu li{border:0!important;padding:0!important;width:100%}
+  #kbs-main-menu ul.sub-menu li a{display:block;width:100%!important;padding:10px 14px!important;border-radius:8px;font-size:14px!important;line-height:1.35!important;letter-spacing:.2px!important;text-transform:none!important;color:var(--sdg-ink)!important;transition:background-color .18s,color .18s,padding-left .18s}
+  #kbs-main-menu ul.sub-menu li a:hover,#kbs-main-menu ul.sub-menu li a:focus-visible,#kbs-main-menu ul.sub-menu li.et-show-dropdown>a{background:var(--sdg-soft)!important;color:var(--sdg-blue)!important;padding-left:18px!important}
+  #kbs-main-menu ul.sub-menu li.current-menu-item>a{color:var(--sdg-blue)!important;font-weight:600}
+  #kbs-main-menu ul.sub-menu li.menu-item-has-children>a::after{top:50%!important;right:12px!important;transform:translateY(-50%) rotate(-90deg)!important;color:#9aa5b1}
+}
+
+/* 3. Footer disclaimer in sentence case */
+.sdg-footer-compliance,.sdg-footer-compliance p,.sdg-footer-compliance a{text-transform:none!important;letter-spacing:normal!important}
+.sdg-footer-compliance p{font-size:12.5px;line-height:1.65;color:#555}
+.sdg-footer-compliance{max-width:1080px;margin:0 auto}
+
+/* 4. Shiny buttons: a light sheen sweeps across on hover, slight lift */
+.et_pb_button,.kbs-btn,.dnxte-coverflow-button,.wpcf7-submit,.sdg-special-btn{transition:transform .25s var(--sdg-ease),box-shadow .25s var(--sdg-ease)!important}
+/* Sheen exists only while hovered, so resting colours stay measurable for contrast audits */
+.et_pb_button:hover,.et_pb_button:focus-visible,.kbs-btn:hover,.kbs-btn:focus-visible,.dnxte-coverflow-button:hover,.wpcf7-submit:not(:disabled):hover,.sdg-special-btn:hover,.sdg-special-btn:focus-visible{background-image:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%)!important;background-size:250% 100%!important;background-repeat:no-repeat!important;animation:sdg-sheen .8s var(--sdg-ease) both;transform:translateY(-2px);box-shadow:0 10px 22px rgba(16,42,67,.18)!important}
+@keyframes sdg-sheen{from{background-position:150% 0}to{background-position:-50% 0}}
+@media (prefers-reduced-motion:reduce){.et_pb_button:hover,.kbs-btn:hover,.dnxte-coverflow-button:hover,.wpcf7-submit:hover,.sdg-special-btn:hover{animation:none;background-image:none!important;transform:none}}
+
+/* 5. Home page: minimal hover feedback */
+.home #main-content .et_pb_blurb{transition:transform .3s var(--sdg-ease)}
+.home #main-content .et_pb_blurb:hover{transform:translateY(-6px)}
+.home #main-content .et_pb_blurb .et_pb_main_blurb_image img{transition:transform .35s var(--sdg-ease)}
+.home #main-content .et_pb_blurb:hover .et_pb_main_blurb_image img{transform:scale(1.08)}
+.home #main-content .et_pb_image .et_pb_image_wrap{overflow:hidden;display:inline-block}
+.home #main-content .et_pb_image img{transition:transform .6s var(--sdg-ease)}
+.home #main-content .et_pb_image:hover img{transform:scale(1.03)}
+.home #main-content .dnxte-msnary-item img{transition:transform .3s var(--sdg-ease),filter .3s}
+.home #main-content .dnxte-msnary-item:hover img{transform:scale(1.08);filter:drop-shadow(0 6px 10px rgba(16,42,67,.15))}
+.home #main-content .dnxte-tstimonial-item-con{transition:transform .3s var(--sdg-ease),box-shadow .3s var(--sdg-ease)}
+.home #main-content .dnxte-tstimonial-item-con:hover{transform:translateY(-4px)}
+.home #main-content .et_pb_toggle_title{transition:color .2s}
+.home #main-content .et_pb_toggle:hover .et_pb_toggle_title{color:var(--sdg-blue)!important}
+.home #main-content .et_pb_accordion_item{transition:background-color .25s}
+.home #kbs-locations-acc .et_pb_accordion_item:hover{background-color:rgba(255,255,255,.06)}
+.home #main-content .et_pb_text_inner a:not(.et_pb_button){background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .3s var(--sdg-ease)}
+.home #main-content .et_pb_text_inner a:not(.et_pb_button):hover{background-size:100% 1px}
+.home #main-content .swiper-pagination-bullet{transition:background-color .25s,color .25s,transform .25s}
+.home #main-content .swiper-pagination-bullet:hover{transform:translateY(-2px)}
+
+/* 2. Home page animations: hero entrance + scroll reveal (classes added by JS) */
+.sdg-anim .sdg-reveal{opacity:0;transform:translateY(24px);transition:opacity .7s var(--sdg-ease),transform .7s var(--sdg-ease)}
+.sdg-anim .sdg-reveal.sdg-in{opacity:1;transform:none}
+.sdg-anim .kbs-hero-section .et_pb_module{animation:sdg-rise .9s var(--sdg-ease) both}
+.sdg-anim .kbs-hero-section .et_pb_module:nth-child(2){animation-delay:.15s}
+.sdg-anim .kbs-hero-section .et_pb_module:nth-child(3){animation-delay:.3s}
+.sdg-anim .kbs-hero-section .et_pb_module:nth-child(4){animation-delay:.45s}
+@keyframes sdg-rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* 6. Text-based specials */
+.sdg-special{position:relative;display:flex;align-items:stretch;min-height:100%;background:#fff;border:1px solid #e3ebf2;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(16,42,67,.08);transition:transform .3s var(--sdg-ease),box-shadow .3s var(--sdg-ease);text-align:left}
+.sdg-special:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,42,67,.14)}
+.sdg-special::before{content:"";flex:0 0 8px;background:linear-gradient(180deg,var(--sdg-green),var(--sdg-blue))}
+.sdg-special-body{padding:26px 28px 28px}
+.sdg-special-tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--sdg-green-dark);background:#eef7e3;border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.sdg-special-price{display:block;font-size:52px;line-height:1;font-weight:800;color:var(--sdg-blue);letter-spacing:-1px;margin-bottom:10px}
+.sdg-special-title{font-size:26px!important;line-height:1.2!important;font-weight:700!important;color:var(--sdg-ink)!important;text-transform:uppercase;padding:0 0 10px!important;margin:0!important}
+.sdg-special-title span{display:block;font-weight:400}
+.sdg-special-text{font-size:16px;line-height:1.6;color:#444;margin:0 0 18px;padding:0}
+.sdg-special-btn{display:inline-block;background-color:var(--sdg-green-dark);color:#fff!important;font-weight:600;font-size:14px;letter-spacing:.5px;text-transform:uppercase;padding:12px 22px;border-radius:6px;text-decoration:none!important}
+@media (max-width:767px){.sdg-special-price{font-size:42px}.sdg-special-title{font-size:22px!important}.sdg-special-body{padding:22px}}
+
+/* 7. Appointment form fields (popup + page forms) */
+.wpcf7-form label{font-size:12px;font-weight:600;letter-spacing:.6px;color:#3e4c59}
+.wpcf7-form input[type=text],.wpcf7-form input[type=email],.wpcf7-form select,.wpcf7-form textarea{background:#f7fafc!important;border:1.5px solid #d9e2ec!important;border-radius:10px!important;color:var(--sdg-ink)!important;transition:border-color .2s,box-shadow .2s,background-color .2s!important}
+.wpcf7-form input[type=text]:hover,.wpcf7-form input[type=email]:hover,.wpcf7-form select:hover,.wpcf7-form textarea:hover{border-color:#b6c6d6!important}
+.wpcf7-form input[type=text]:focus,.wpcf7-form input[type=email]:focus,.wpcf7-form select:focus,.wpcf7-form textarea:focus{outline:none!important;background:#fff!important;border-color:var(--sdg-blue)!important;box-shadow:0 0 0 4px rgba(27,117,188,.15)!important}
+.wpcf7-form .wpcf7-not-valid{border-color:#c62828!important;background:#fff8f8!important}
+.wpcf7-form .wpcf7-not-valid-tip{font-size:12.5px;margin-top:6px;color:#c62828}
+.wpcf7-form ::placeholder{color:#8696a7;opacity:1}
+.wpcf7-form .wpcf7-submit{border-radius:10px!important}
+.wpcf7-form .wpcf7-list-item-label{text-transform:none!important}
+.kbs-popup-box>.et_pb_column{border-radius:18px!important;box-shadow:0 30px 80px rgba(16,42,67,.35)!important}
+.kbs-popup-box>.et_pb_column>.close{border-radius:50%!important}
+/* 8. Required privacy consent */
+.sdg-consent-field{margin:6px 0 12px!important;padding:12px 14px!important;background:#f3f8fc;border:1.5px solid #d6e6f3;border-radius:10px}
+.sdg-consent-field .wpcf7-list-item{margin:0!important}
+.sdg-consent-field label{display:flex;gap:10px;align-items:flex-start;font-size:13px!important;font-weight:400!important;letter-spacing:0!important;line-height:1.5;color:#334e68!important;text-transform:none!important;cursor:pointer}
+.sdg-consent-field input[type=checkbox]{flex:0 0 18px;width:18px;height:18px;margin-top:2px;accent-color:var(--sdg-blue)}
+.sdg-consent-field a{color:var(--sdg-blue)!important;text-decoration:underline}
+.sdg-consent-field.sdg-invalid{border-color:#c62828;background:#fff8f8}
+
+@media (prefers-reduced-motion:reduce){.sdg-anim .sdg-reveal{opacity:1!important;transform:none!important}.sdg-anim .kbs-hero-section .et_pb_module{animation:none!important}}
+body.pojo-a11y-reduced-motion .sdg-reveal{opacity:1!important;transform:none!important}
+.sdg-consent-field .wpcf7-list-item-label{display:block;line-height:1.55!important;font-size:13px!important}
+.wpcf7-form .acceptance .wpcf7-list-item-label{line-height:1.55!important}
+.sdg-special .sdg-special-tag{display:inline-flex!important;align-items:center;line-height:1.4!important;padding:5px 12px!important;margin:0 0 12px!important}
+.sdg-special .sdg-special-price{padding:0!important}

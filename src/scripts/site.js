@@ -9,6 +9,7 @@ import { initForms } from './forms';
 import { initA11yToolbar } from './a11y-toolbar';
 import { initA11yFixes } from './a11y-fixes';
 import { initConsent } from './consent';
+import { initEnhancements } from './enhance';
 
 const PROD_ORIGIN = 'https://www.saluddentalgroupnm.com';
 let done = false;
@@ -45,6 +46,7 @@ export function initSite({ linkOptions }) {
   safe(initForms);
   safe(initMasonry);
   safe(initA11yFixes);
+  safe(initEnhancements);
   const sliders = safe(initSliders);
   if (sliders && sliders.then) {
     sliders.then(() => {
