@@ -118,11 +118,12 @@ export function getSpecial(name) {
 const cssVer = new Map();
 export function cssHref(cssKey) {
   if (!cssVer.has(cssKey)) {
-    const file = path.join(ROOT, 'public/assets/css/p', `${cssKey}.css`);
+    // Purged per-page CSS (scripts/build/purge-css.mjs, run as `prebuild`)
+    const file = path.join(ROOT, 'public/assets/css/pp', `${cssKey}.css`);
     const h = crypto.createHash('sha1').update(fs.readFileSync(file)).digest('hex').slice(0, 10);
     cssVer.set(cssKey, h);
   }
-  return `/assets/css/p/${cssKey}.css?v=${cssVer.get(cssKey)}`;
+  return `/assets/css/pp/${cssKey}.css?v=${cssVer.get(cssKey)}`;
 }
 
 export function pageHasContentForm(page) {

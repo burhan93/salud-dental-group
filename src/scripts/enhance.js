@@ -8,8 +8,11 @@ export function initEnhancements() {
   if (reduced || !('IntersectionObserver' in window)) return;
   body.classList.add('sdg-anim');
   const targets = [];
+  // Modules already on screen at start-up stay visible (no re-hiding of painted content,
+  // which would delay LCP / Speed Index); only content below the fold reveals on scroll.
+  const vh = window.innerHeight;
   document.querySelectorAll('#main-content .et_pb_section:not(.kbs-hero-section) .et_pb_column').forEach((col) => {
-    Array.from(col.children).filter((m) => (m.classList.contains('et_pb_module') || m.classList.contains('et_pb_button_module_wrapper')) && !m.classList.contains('kbs-map')).forEach((m, i) => {
+    Array.from(col.children).filter((m) => (m.classList.contains('et_pb_module') || m.classList.contains('et_pb_button_module_wrapper')) && !m.classList.contains('kbs-map') && m.getBoundingClientRect().top > vh).forEach((m, i) => {
       m.classList.add('sdg-reveal');
       m.style.transitionDelay = `${Math.min(i, 4) * 70}ms`;
       targets.push(m);

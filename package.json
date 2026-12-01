@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "audit:w3c": "node scripts/audit/w3c.mjs",
-    "audit:a11y": "node scripts/audit/a11y.cjs"
+    "audit:a11y": "node scripts/audit/a11y.cjs",
+    "prebuild": "node scripts/build/purge-css.mjs"
   },
   "repository": {
     "type": "git",
@@ -21,7 +22,8 @@
   "homepage": "https://github.com/burhan93/salud-dental-group#readme",
   "devDependencies": {
     "axe-core": "^4.14.1",
-    "vnu-jar": "^26.11.28"
+    "vnu-jar": "^26.11.28",
+    "postcss": "^8.5.34"
   },
   "dependencies": {
     "next": "^15.5.29",
@@ -33,6 +35,6 @@
     "node": ">=20"
   },
   "overrides": {
-    "postcss": "^8.5.34"
+    "postcss": "$postcss"
   }
 }

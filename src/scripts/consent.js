@@ -57,7 +57,11 @@ function save(choice) {
 }
 
 let bar;
-function hide() { if (bar) bar.hidden = true; }
+function hide() {
+  if (!bar) return;
+  bar.hidden = true;
+  document.documentElement.classList.add('sdg-consent-set');
+}
 
 function show(prefs = false) {
   if (!bar) return;
@@ -67,6 +71,7 @@ function show(prefs = false) {
   bar.querySelector('.sdg-consent-prefs').hidden = !prefs;
   bar.querySelector('[data-consent=prefs]').setAttribute('aria-expanded', String(prefs));
   bar.hidden = false;
+  document.documentElement.classList.remove('sdg-consent-set');
   if (prefs) bar.querySelector('#sdg-consent-analytics').focus();
 }
 

@@ -34,3 +34,6 @@ body.pojo-a11y-text-spacing p{margin-bottom:2em!important}
 .sdg-blog-profile{display:flex;gap:16px;align-items:flex-start;border-top:1px solid #e5e5e5;margin-top:30px;padding-top:20px}
 .sdg-blog-profile img{border-radius:50%;flex:0 0 96px}
 .sdg-blog-disclaimer{font-size:14px;font-style:italic;margin-top:16px}
+/* Cookie bar hidden before first paint when a choice is stored or GPC is on */
+html.sdg-consent-set .sdg-consent{display:none}
+html:not(.js) .sdg-consent{display:none}

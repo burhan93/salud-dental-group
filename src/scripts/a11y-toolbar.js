@@ -62,7 +62,19 @@ export function initA11yToolbar() {
     },
   };
 
+  // Mode styles (contrast, grayscale, font size...) are loaded the first time any mode is used.
+  let modesLoaded = false;
+  const loadModes = () => {
+    if (modesLoaded) return;
+    modesLoaded = true;
+    const l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = '/assets/css/a11y-modes.css?v=1';
+    document.head.appendChild(l);
+  };
+
   const activate = (action, isActive) => {
+    loadModes();
     const group = btn(action).dataset.actionGroup;
     active[action] = !isActive;
     actions[group](action, isActive);

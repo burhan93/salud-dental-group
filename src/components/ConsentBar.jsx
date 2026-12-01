@@ -1,8 +1,10 @@
-// Small, non-blocking cookie bar (Allow | Deny | Preferences). Hidden until the
-// consent script decides it is needed; reopened by any "Privacy settings" link.
+// Small, non-blocking cookie bar (Allow | Deny | Preferences). Painted with the first
+// render (no layout shift, no late paint); an inline <head> check hides it before paint
+// when a choice is already stored or Global Privacy Control is on. Reopened by any
+// "Privacy settings" link.
 export default function ConsentBar() {
   return (
-    <div id="sdg-consent" className="sdg-consent" role="region" aria-label="Cookie choices" hidden>
+    <div id="sdg-consent" className="sdg-consent" role="region" aria-label="Cookie choices">
       <p className="sdg-consent-text">
         We use optional cookies for analytics only if you allow them. See our <a href="/privacy-policy/">Privacy Policy</a>.
       </p>
