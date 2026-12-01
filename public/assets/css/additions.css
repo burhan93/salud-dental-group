@@ -37,3 +37,8 @@ body.pojo-a11y-text-spacing p{margin-bottom:2em!important}
 /* Cookie bar hidden before first paint when a choice is stored or GPC is on */
 html.sdg-consent-set .sdg-consent{display:none}
 html:not(.js) .sdg-consent{display:none}
+/* Painted before web fonts load: system fonts keep its size stable (no layout shift on font swap) */
+.sdg-consent,.sdg-consent button,.sdg-consent a,.sdg-consent label{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif!important}
+/* Coverflow carousel + logo masonry: keep items inside the module while Swiper initialises (a momentary
+   overflow made mobile browsers zoom the page out for a frame, shifting fixed elements) */
+.dnxte_coverflowslider_parent,.dnxte-msnary-wrapper{overflow-x:clip}

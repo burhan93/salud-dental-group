@@ -101,7 +101,9 @@ for (const f of files) {
       if (/^(media|supports|container|document|layer)$/i.test(at.name) && at.nodes && at.nodes.length === 0) { at.remove(); changed = true; }
     });
   }
-  const out = root.toString().replace(/\n{2,}/g, '\n');
+  const out = root.toString().replace(/\n{2,}/g, '\n')
+    // Divi's icon font ships as uncompressed WOFF (92 KB); offer the lossless WOFF2 (29 KB) first.
+    .replace(/url\(([^)]*\/modules\/all\/modules)\.woff\) format\("woff"\)/g, 'url($1.woff2) format("woff2"),url($1.woff) format("woff")');
   fs.writeFileSync(path.join(OUT, f), out);
   before += css.length;
   after += out.length;
